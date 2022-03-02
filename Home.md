@@ -11,7 +11,7 @@
 <p id="intro">A empresa 4UMusic é voltada para a arte musical ! Dessa forma, buscamos otimizar os processos de negociação e organização de musicas nas festas, eventos e outros através da conexão entre as bandas, músicos, dj's e etc, com o cliente. A música é um elemento muito importante nesses tipos de ambiente, por isso, a 4UMusic quis implementar um método rápido e prático para todos os públicos que querem, ou organizar uma festa com uma boa música, ou fornecer a música para uma boa festa !  Estamos sempre buscando melhorias para otimizar o processo de busca do cliente com a banda, com a finalidade de tornar os seus eventos musicais cada vez mais animados !</p><br>
 
 <br>
-<p>Perfeição</p>
+<p>Kawê</p>
 <p>Meu nome é Kawê Vinicius Barboza de Carvalho, tenho 20 anos. Atualmente estou cursando Ciências da Computação na instituição de ensino FEI e me encontro no 5º ciclo do curso, cujo previsão de término seja em 2023. Possui conhecimento de algumas linguagens de programação como Python, Java, Javascript e C. Sou um pouco tímido, mas o trabalho em equipe me auxilia na quebra dessa barreira. Possuo experiências em trabalho em equipe devido ao meu antigo emprego na Volkswagen.</p>
 
 <br>
