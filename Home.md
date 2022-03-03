@@ -20,7 +20,7 @@
 
 <br>
 <p>Pedro</p>
-<p>Meu nome é Pedro, tenho :) anos e, atualmente, estou cursando o quinto ciclo de Ciências da Computação na FEI. Detenho conhecimentos em algumas linguagens de programação, tais como Python, JavaScript, Java, C. Além disso, possuo maior experiência em JavaScript devido à estágios previamente realizados.</p>
+<p>Meu nome é Pedro, tenho 20 anos e, atualmente, estou cursando o quinto ciclo de Ciências da Computação na FEI. Detenho conhecimentos em algumas linguagens de programação, tais como Python, JavaScript, Java, C. Além disso, possuo maior experiência em JavaScript devido à estágios previamente realizados.</p>
 
 <br>
 <p>Rafael</p>
