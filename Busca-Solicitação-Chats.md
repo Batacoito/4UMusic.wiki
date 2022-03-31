@@ -1,9 +1,6 @@
-* Busca (Feito por [Kawe Carvalho](https://github.com/kawexds))
+* Busca/ Solicitação (Feito por [Kawe Carvalho](https://github.com/kawexds))
 
 ![](https://i.imgur.com/cNorFW6.jpg)
-
-* Solicitação (Feito por [Kawe Carvalho](https://github.com/kawexds))
-
 ![](https://i.imgur.com/8ymxDQb.jpg)
 
 * Pop Up's de erro (Feito por [Kawe Carvalho](https://github.com/kawexds))
