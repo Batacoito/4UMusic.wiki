@@ -12,3 +12,8 @@
 
 ![](https://i.imgur.com/h2QNl1F.png)
 ![](https://i.imgur.com/iABLyZI.png)
+
+* Avaliação (Feito por xxx)
+
+![](https://i.imgur.com/9jtajL1.png)
+![](https://i.imgur.com/BHIMLIC.png)
