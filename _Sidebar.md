@@ -5,7 +5,7 @@
 
 **Protótipos**
 * [Tela Inicial/ Cadastro/ Login](https://github.com/Batacoito/4UMusic/wiki/Tela-Inicial--Cadastro--Login)
-* [Busca/ Solicitação/ Chats](https://github.com/Batacoito/4UMusic/wiki/Busca)
+* [Busca/ Solicitação/ Chats](https://github.com/Batacoito/4UMusic/wiki/Busca--Solicitação-Chats)
 * [Pre-Pagamento](https://github.com/Batacoito/4UMusic/wiki/Pre---Pagamento)
 * [Tela de Entrada](https://github.com/Batacoito/4UMusic/wiki/Tela-de-Entrada)
 * [Cliente - Cadastro de Cartão](https://github.com/Batacoito/4UMusic/wiki/Cliente---Cadastro-de-Cart%C3%A3o)
