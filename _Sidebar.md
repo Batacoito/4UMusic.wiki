@@ -15,4 +15,4 @@
 * [Perfil - Prestador](https://github.com/Batacoito/4UMusic/wiki/Perfil-Prestador)
 * [Propostas - Prestador](https://github.com/Batacoito/4UMusic/wiki/Propostas-Prestador)
 * [Menu - Festas - Prestador](https://github.com/Batacoito/4UMusic/wiki/Menu-Festas-Prestador)
-* [Client - Festa Cancelamento/ Festa Alteração](https://github.com/Batacoito/4UMusic/wiki/Cliente---Festa-Cancelamento--Festa-Altera%C3%A7%C3%A3o)
+* [Cliente - Festa Cancelamento/ Festa Alteração](https://github.com/Batacoito/4UMusic/wiki/Cliente---Festa-Cancelamento--Festa-Altera%C3%A7%C3%A3o)
