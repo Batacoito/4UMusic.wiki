@@ -13,3 +13,4 @@
 * [Pós-Pagamento](https://github.com/Batacoito/4UMusic/wiki/P%C3%B3s-Pagamento)
 * [Presença](https://github.com/Batacoito/4UMusic/wiki/Presen%C3%A7a)
 * [Perfil - Prestador](https://github.com/Batacoito/4UMusic/wiki/Perfil-Prestador)
+* [Propostas - Prestador](https://github.com/Batacoito/4UMusic/wiki/Propostas-Prestador)
