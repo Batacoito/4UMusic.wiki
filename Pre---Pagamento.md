@@ -1,4 +1,4 @@
-Pagamento (feito por xxx):
+Pagamento (feito por [Pedro Mercês](https://github.com/Batacoito)):
 
 ![](https://imgur.com/EMOUjFB.png) 
 
