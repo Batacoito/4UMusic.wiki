@@ -11,7 +11,8 @@
 ![](https://i.imgur.com/01KPUmp.png)
 ![](https://i.imgur.com/J3fftTe.png)
 
-* Cadastro Prestador (Feito por xxx)
+* Cadastro Prestador (Feito por ![Rafeal Carraro](https://github.com/rcarraro))
+
 ![](https://i.imgur.com/VzQGUeB.png)
 ![](https://i.imgur.com/KY17HX5.png)
 ![](https://i.imgur.com/QoSVd48.png)
