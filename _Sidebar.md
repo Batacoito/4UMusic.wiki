@@ -8,4 +8,4 @@
 * [Busca](https://github.com/Batacoito/4UMusic/wiki/Busca)
 * [Pre-Pagamento](https://github.com/Batacoito/4UMusic/wiki/Pre---Pagamento)
 * [Tela de Entrada](https://github.com/Batacoito/4UMusic/wiki/Tela-de-Entrada)
-* [Cliente - Cadastro de Cartão](https://github.com/Batacoito/4UMusic/wiki/Cliente---Cadastro-de-Cart%C3%A3o.png)
+* [Cliente - Cadastro de Cartão](https://github.com/Batacoito/4UMusic/wiki/Cliente---Cadastro-de-Cart%C3%A3o)
