@@ -1,2 +1,2 @@
 * Tela Inicial
-![](https://imgur.com/Ra26CM9)
+![](https://i.imgur.com/Ra26CM9.png)
