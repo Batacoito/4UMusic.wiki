@@ -12,7 +12,7 @@
 
 <br>
 <p>Kawê</p>
-<p>Meu nome é Kawê Vinicius Barboza de Carvalho, tenho 20 anos. Atualmente estou cursando Ciências da Computação na instituição de ensino FEI e me encontro no 5º ciclo do curso, cujo previsão de término seja em 2023. Possui conhecimento de algumas linguagens de programação como Python, Java, Javascript e C. Sou um pouco tímido, mas o trabalho em equipe me auxilia na quebra dessa barreira. Possuo experiências em trabalho em equipe devido ao meu antigo emprego na Volkswagen.</p>
+<p>Meu nome é Kawê Vinicius Barboza de Carvalho, tenho 20 anos. Atualmente estou cursando Ciências da Computação na instituição de ensino FEI e me encontro no 5º ciclo do curso, cujo previsão de término seja em 2023. Possuo conhecimento de algumas linguagens de programação como Python, Java, Javascript e C. Sou um pouco tímido, mas o trabalho em equipe me auxilia na quebra dessa barreira. Tenho experiências em trabalho em equipe devido ao meu antigo emprego na Volkswagen.</p>
 
 <br>
 <p>Leonardo</p>
