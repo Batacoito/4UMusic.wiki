@@ -1,4 +1,4 @@
-* Tela Inicial (Feito por [Rafeal Carraro](https://github.com/rcarraro))
+* Tela Inicial (Feito por [Rafael Carraro](https://github.com/rcarraro))
 
 ![](https://i.imgur.com/Ra26CM9.png)
 
