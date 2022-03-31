@@ -8,7 +8,7 @@
 * [Tela de Entrada - Cliente/ Prestador](https://github.com/Batacoito/4UMusic/wiki/Tela-de-Entrada)
 * [Cliente - Perfil/ Cartão](https://github.com/Batacoito/4UMusic/wiki/Cliente---Cadastro-de-Cart%C3%A3o)
 * [Prestador - Perfil](https://github.com/Batacoito/4UMusic/wiki/Perfil-Prestador)
-* [Menu - Festas - Prestador](https://github.com/Batacoito/4UMusic/wiki/Menu-Festas-Prestador)
+* [Prestador - Festa/ Cancelamento](https://github.com/Batacoito/4UMusic/wiki/Menu-Festas-Prestador)
 * [Busca/ Solicitação/ Chats](https://github.com/Batacoito/4UMusic/wiki/Busca-Solicita%C3%A7%C3%A3o-Chats)
 * [Pre-Pagamento](https://github.com/Batacoito/4UMusic/wiki/Pre---Pagamento)
 * [Criação de Festas](https://github.com/Batacoito/4UMusic/wiki/Cria%C3%A7%C3%A3o-de-Festas)
