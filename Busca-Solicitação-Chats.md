@@ -6,7 +6,7 @@
 
 ![](https://i.imgur.com/8ymxDQb.jpg)
 
-*Pop Up's de erro (Feito por Kawe Carvalho)
+* Pop Up's de erro (Feito por Kawe Carvalho)
 
 ![](https://i.imgur.com/OMvui2A.jpg)
 
