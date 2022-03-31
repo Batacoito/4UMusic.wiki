@@ -1,5 +1,11 @@
+* Perfil Prestador/Alteração de Perfil (Feito por [Kawe Carvalho]())
 
+![](https://i.imgur.com/QRHP3Zh.png)
 
-![](https://imgur.com/YtHAnqT.png)
+* Pagamentos/Conta Bancária (Feito por [Kawe Carvalho()])
 
-![](https://imgur.com/ijqSH2g.png)
+![](https://i.imgur.com/IQAYnG7.png)
+
+* Pagamentos/Chave Pix (Feito por [Kawe Carvalho()])
+
+![](https://i.imgur.com/GghxW4d.png)
