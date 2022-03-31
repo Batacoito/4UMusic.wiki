@@ -14,3 +14,4 @@
 * [Presença](https://github.com/Batacoito/4UMusic/wiki/Presen%C3%A7a)
 * [Perfil - Prestador](https://github.com/Batacoito/4UMusic/wiki/Perfil-Prestador)
 * [Propostas - Prestador](https://github.com/Batacoito/4UMusic/wiki/Propostas-Prestador)
+* [Menu - Festas - Prestador](https://github.com/Batacoito/4UMusic/wiki/Menu-Festas-Prestador)
