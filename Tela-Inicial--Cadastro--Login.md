@@ -12,5 +12,11 @@
 ![](https://i.imgur.com/J3fftTe.png)
 
 * Cadastro Prestador (Feito por xxx)
+![](https://i.imgur.com/VzQGUeB.png)
+![](https://i.imgur.com/KY17HX5.png)
+![](https://i.imgur.com/QoSVd48.png)
+
+![](https://i.imgur.com/KyNZecO.png)
+![](https://i.imgur.com/LeXHTOs.png)
 
 
