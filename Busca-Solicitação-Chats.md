@@ -1,4 +1,4 @@
-* Busca (Feito por Kawe Carvalho)
+* Busca (Feito por [Kawe Carvalho](https://github.com/kawexds))
 
 ![](https://i.imgur.com/cNorFW6.jpg)
 
