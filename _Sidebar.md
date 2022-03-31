@@ -6,3 +6,4 @@
 **Protótipos**
 * [Tela Inicial/ Cadastro/ Login](https://github.com/Batacoito/4UMusic/wiki/Tela-Inicial--Cadastro--Login)
 * [Busca](https://github.com/Batacoito/4UMusic/wiki/Busca)
+* [Busca](https://github.com/Batacoito/4UMusic/wiki/Pre---Pagamento)
