@@ -6,6 +6,6 @@
 
 ![](https://i.imgur.com/v3tQFjf.png)
 
-* Cancelamento de Serviço feito pelo Cliente (Feito por)
+* Pop-Up de cancelamento de Serviço feito pelo Cliente (Feito por)
 
 ![](https://i.imgur.com/yJV13WQ.png)
