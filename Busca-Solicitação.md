@@ -5,6 +5,6 @@
 
 * Resposta do Prestador (Feito por [Kawe Carvalho](https://github.com/kawexds))
 
-![](https://i.imgur.com/xDT15nd.jpg)
+![](https://i.imgur.com/CrB5Fuf.png)
 
 
