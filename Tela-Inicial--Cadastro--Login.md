@@ -16,13 +16,13 @@
 
 * Cadastro Prestador - Sozinho (Feito por [Rafael Carraro](https://github.com/rcarraro))
 
-![](https://i.imgur.com/0ZaI7rf.png)
-![](https://i.imgur.com/K7Y4Pie.png)
-![](https://i.imgur.com/Xd8Uc9v.png)
+![](https://i.imgur.com/bpMKMrt.png)
+![](https://i.imgur.com/DrPcnP0.png)
+![](https://i.imgur.com/2Dtamxs.png)
 
 
 * Login (Feito por [Rafael Carraro](https://github.com/rcarraro))
 
-![](https://i.imgur.com/GznQ3p5.png)
+![](https://i.imgur.com/kDDd56j.png)
 
 
