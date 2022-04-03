@@ -6,16 +6,13 @@ Lista de cartões (feito por [Rafael Carraro](https://github.com/rcarraro)):
 
 ![](https://imgur.com/QA5xWuy.png)
 
+Cadastro de novo cartão (feito por [Rafael Carraro](https://github.com/rcarraro)): 
+
+![](https://imgur.com/OHFUQdV.png)
+
 Remoção de cartão (feito por [Rafael Carraro](https://github.com/rcarraro)): 
 
 ![](https://imgur.com/Y1oykAc.png)
 
-Cadastro de novo cartão (feito por [Rafael Carraro](https://github.com/rcarraro)): 
-
-![](https://imgur.com/rYzYS3g.png)
-
-COnfirmação de cadastro de novo cartão (feito por [Rafael Carraro](https://github.com/rcarraro)): 
-
-![](https://imgur.com/KVqCzWN.png)
 
 
