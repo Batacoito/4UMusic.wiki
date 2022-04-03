@@ -1,10 +1,10 @@
 * Cancelamento (Feito por [Leonardo Marinaro](https://github.com/LeoMarinaro))
 
-![](https://i.imgur.com/NoHHT1W.png)
+![](https://i.imgur.com/XlFOVnQ.png)
 
 * Pop Up de cancelamento feito pelo prestador (Feito por [Leonardo Marinaro](https://github.com/LeoMarinaro))
 
-![](https://i.imgur.com/SrrIXTX.png)
+![](https://i.imgur.com/g8H0S53.png)
 
 * Alteração (Feito por [Leonardo Marinaro](https://github.com/LeoMarinaro))
 
