@@ -8,7 +8,7 @@ Lista de cartões (feito por [Rafael Carraro](https://github.com/rcarraro)):
 
 Remoção de cartão (feito por [Rafael Carraro](https://github.com/rcarraro)): 
 
-![](https://imgur.com/sFcZ3sM.png)
+![](https://imgur.com/Y1oykAc.png)
 
 Cadastro de novo cartão (feito por [Rafael Carraro](https://github.com/rcarraro)): 
 
