@@ -10,7 +10,7 @@ Cancelamento solicitante:
 
 ![](https://imgur.com/xlZ3zlb.jpeg)
 
-alteração de horário:
+alteração:
 
 ![](https://imgur.com/NmFquxQ.jpeg)
 
