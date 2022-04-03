@@ -7,17 +7,21 @@
 ![](https://i.imgur.com/tfpdviv.png)
 ![](https://i.imgur.com/ibpter9.png)
 
-* Cadastro Prestador (Feito por [Rafael Carraro](https://github.com/rcarraro))
+* Cadastro Prestador - Grupo (Feito por [Rafael Carraro](https://github.com/rcarraro))
 
-![](https://i.imgur.com/VzQGUeB.png)
-![](https://i.imgur.com/KY17HX5.png)
-![](https://i.imgur.com/QoSVd48.png)
+![](https://i.imgur.com/tfpdviv.png)
+![](https://i.imgur.com/6bHAa1O.png)
+![](https://i.imgur.com/Xd8Uc9v.png)
 
-![](https://i.imgur.com/KyNZecO.png)
-![](https://i.imgur.com/LeXHTOs.png)
+* Cadastro Prestador - Sozinho (Feito por [Rafael Carraro](https://github.com/rcarraro))
+
+![](https://i.imgur.com/0ZaI7rf.png)
+![](https://i.imgur.com/K7Y4Pie.png)
+![](https://i.imgur.com/Xd8Uc9v.png)
+
 
 * Login (Feito por [Rafael Carraro](https://github.com/rcarraro))
 
-![](https://i.imgur.com/vWI25In.png)
+![](https://i.imgur.com/GznQ3p5.png)
 
 
