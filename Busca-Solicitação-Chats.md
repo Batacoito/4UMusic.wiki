@@ -7,7 +7,4 @@
 
 ![](https://i.imgur.com/xDT15nd.jpg)
 
-* Chats (Feito por [Kawe Carvalho](https://github.com/kawexds))
-
-![](https://i.imgur.com/yXAfdZw.jpg)
 
