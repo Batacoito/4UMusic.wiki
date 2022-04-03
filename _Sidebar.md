@@ -13,6 +13,5 @@
 * [Busca/ Solicitação](https://github.com/Batacoito/4UMusic/wiki/Busca-Solicita%C3%A7%C3%A3o)
 * [Cliente - Festa Cancelamento/ Festa Alteração](https://github.com/Batacoito/4UMusic/wiki/Cliente---Festa-Cancelamento--Festa-Altera%C3%A7%C3%A3o)
 * [Prestador - Proposta Festa/ Proposta Alteração](https://github.com/Batacoito/4UMusic/wiki/Propostas-Prestador)
-* [Pre-Pagamento](https://github.com/Batacoito/4UMusic/wiki/Pre---Pagamento)
 * [Pós-Pagamento](https://github.com/Batacoito/4UMusic/wiki/P%C3%B3s-Pagamento)
 * [Presença](https://github.com/Batacoito/4UMusic/wiki/Presen%C3%A7a)
