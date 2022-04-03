@@ -9,13 +9,13 @@
 
 * Pré - Pagamento com pix (Feito por [Kawe Carvalho](https://github.com/kawexds))
 
-![](https://i.imgur.com/J35VLkH.png)
-![](https://i.imgur.com/6bPclHJ.png)
+![](https://i.imgur.com/MKf0Su2.png)
+![](https://i.imgur.com/OkEdzJC.png)
 
 * Pré - Pagamento com cartão (Feito por [Kawe Carvalho](https://github.com/kawexds))
 
-![](https://i.imgur.com/J35VLkH.png)
-![](https://i.imgur.com/9tE28Nv.png)
+![](https://i.imgur.com/MKf0Su2.png)
+![](https://i.imgur.com/cbcX3SN.png)
 
 * Resposta ao Prestador (Feito por [Kawe Carvalho](https://github.com/kawexds))
 
