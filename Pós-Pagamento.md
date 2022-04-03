@@ -8,8 +8,8 @@
 
 * Cartão (Feito por [Pedro Mercês](https://github.com/Batacoito))
 
-![](https://imgur.com/TFoXzoX.png)
+![](https://imgur.com/98T1R34.png)
 
 * Avaliação (Feito por [Pedro Mercês](https://github.com/Batacoito))
 
-![](https://imgur.com/cRk4neI.png)
+![](https://imgur.com/tMTHaM4.png)
