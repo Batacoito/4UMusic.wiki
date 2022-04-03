@@ -4,7 +4,7 @@
 
 * Propostas Festa (Feito por Feito por [Leonardo Marinaro](https://github.com/LeoMarinaro))
 
-![](https://i.imgur.com/liqWh2H.png)
+![](https://i.imgur.com/yOXeXe4.png)
 
 * Proposta Alteração Festa (Feito por Feito por [Leonardo Marinaro](https://github.com/LeoMarinaro))
 
