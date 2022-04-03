@@ -1,6 +1,6 @@
 * Menu de Shows (Feito por [Kawe Carvalho](https://github.com/kawexds))
 
-![](https://i.imgur.com/6QxqoRl.png)
+![](https://i.imgur.com/ZV1XkqJ.png)
 
 * Cancelamento de Festa pelo Prestador (Feito por [Kawe Carvalho](https://github.com/kawexds))
 
