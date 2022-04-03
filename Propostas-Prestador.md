@@ -1,6 +1,6 @@
 * Menu (Feito por Feito por [Leonardo Marinaro](https://github.com/LeoMarinaro))
 
-![](https://imgur.com/nPndDk7.png)
+![](https://i.imgur.com/QSGn9Lw.png)
 
 * Propostas Festa (Feito por Feito por [Leonardo Marinaro](https://github.com/LeoMarinaro))
 
