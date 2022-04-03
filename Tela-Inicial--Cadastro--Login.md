@@ -9,7 +9,7 @@
 
 * Cadastro Prestador - Grupo (Feito por [Rafael Carraro](https://github.com/rcarraro))
 
-![](https://i.imgur.com/tfpdviv.png)
+![](https://i.imgur.com/F4qTaHc.png)
 ![](https://i.imgur.com/6bHAa1O.png)
 ![](https://i.imgur.com/Xd8Uc9v.png)
 
