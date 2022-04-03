@@ -1,10 +1,10 @@
 Cadastro:
 
-![](https://imgur.com/iRb2CQm.jpeg)
+![](https://imgur.com/k4GSEeM.jpeg)
 
 Solicitação:
 
-![](https://imgur.com/RVVpRBI.jpeg)
+![](https://imgur.com/5rAwCpW.jpeg)
 
 Cancelamento solicitante:
 
@@ -12,5 +12,5 @@ Cancelamento solicitante:
 
 Alteração:
 
-![](https://imgur.com/HaC8obG.jpeg)
+![](https://imgur.com/ylMaLGM.jpeg)
 
