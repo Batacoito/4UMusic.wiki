@@ -1,4 +1,4 @@
-Cadastramento:
+Cadastro:
 
 ![](https://imgur.com/iRb2CQm.jpeg)
 
