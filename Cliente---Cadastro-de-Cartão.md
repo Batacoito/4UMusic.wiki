@@ -1,6 +1,6 @@
 Perfil do prestador (feito por [Rafael Carraro](https://github.com/rcarraro)):
 
-![](https://imgur.com/1JnXWc8.png)]
+![](https://imgur.com/XzFXtFn.png)]
 
 Lista de cartões (feito por [Rafael Carraro](https://github.com/rcarraro)): 
 
