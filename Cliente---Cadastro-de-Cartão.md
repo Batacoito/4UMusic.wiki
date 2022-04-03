@@ -4,7 +4,7 @@ Perfil do prestador (feito por [Rafael Carraro](https://github.com/rcarraro)):
 
 Lista de cartões (feito por [Rafael Carraro](https://github.com/rcarraro)): 
 
-![](https://imgur.com/hC16Io2.png)
+![](https://imgur.com/QA5xWuy.png)
 
 Remoção de cartão (feito por [Rafael Carraro](https://github.com/rcarraro)): 
 
