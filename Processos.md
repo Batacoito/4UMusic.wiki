@@ -2,5 +2,7 @@ Cadastra:
 ![](https://imgur.com/iRb2CQm.jpeg)
 Utilização:
 ![](https://imgur.com/RVVpRBI.jpeg)
-Modificar agendamento:
+Cancelamento solicitante:
+![](https://imgur.com/xlZ3zlb.jpeg)
+
 Avaliar:
