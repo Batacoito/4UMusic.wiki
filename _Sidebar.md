@@ -10,7 +10,7 @@
 * [Cliente - Festa/Criação Festa ](https://github.com/Batacoito/4UMusic/wiki/Cria%C3%A7%C3%A3o-de-Festas)
 * [Prestador - Perfil/ Conta](https://github.com/Batacoito/4UMusic/wiki/Perfil-Prestador)
 * [Prestador - Festa/ Cancelamento Show](https://github.com/Batacoito/4UMusic/wiki/Menu-Festas-Prestador)
-* [Busca/ Solicitação](https://github.com/Batacoito/4UMusic/wiki/Busca-Solicita%C3%A7%C3%A3o-Chats)
+* [Busca/ Solicitação](https://github.com/Batacoito/4UMusic/wiki/Busca-Solicita%C3%A7%C3%A3o)
 * [Cliente - Festa Cancelamento/ Festa Alteração](https://github.com/Batacoito/4UMusic/wiki/Cliente---Festa-Cancelamento--Festa-Altera%C3%A7%C3%A3o)
 * [Prestador - Proposta Festa/ Proposta Alteração](https://github.com/Batacoito/4UMusic/wiki/Propostas-Prestador)
 * [Pre-Pagamento](https://github.com/Batacoito/4UMusic/wiki/Pre---Pagamento)
