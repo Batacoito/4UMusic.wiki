@@ -1,19 +1,15 @@
 * Pop Up (Feito por [Pedro Mercês](https://github.com/Batacoito))
 
-![](https://i.imgur.com/zBK762U.png)
+![](https://imgur.com/korJXiQ.png)
 
 * PIX (Feito por [Pedro Mercês](https://github.com/Batacoito))
 
-![](https://i.imgur.com/k83mSeq.png)
-![](https://i.imgur.com/REzeaNJ.png)
-![](https://i.imgur.com/QLk5mu2.png)
+![](https://imgur.com/VgjO0VB.png)
 
 * Cartão (Feito por [Pedro Mercês](https://github.com/Batacoito))
 
-![](https://i.imgur.com/h2QNl1F.png)
-![](https://i.imgur.com/iABLyZI.png)
+![](https://imgur.com/TFoXzoX.png)
 
 * Avaliação (Feito por [Pedro Mercês](https://github.com/Batacoito))
 
-![](https://i.imgur.com/9jtajL1.png)
-![](https://i.imgur.com/BHIMLIC.png)
+![](https://imgur.com/cRk4neI.png)
