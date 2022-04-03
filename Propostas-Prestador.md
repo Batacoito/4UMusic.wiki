@@ -1,6 +1,6 @@
 * Menu (Feito por Feito por [Leonardo Marinaro](https://github.com/LeoMarinaro))
 
-![](https://i.imgur.com/666aJBf.png)
+![](https://imgur.com/HYqcv2u.png)
 
 * Propostas Festa (Feito por Feito por [Leonardo Marinaro](https://github.com/LeoMarinaro))
 
@@ -8,7 +8,7 @@
 
 * Proposta Alteração Festa (Feito por Feito por [Leonardo Marinaro](https://github.com/LeoMarinaro))
 
-![](https://i.imgur.com/MxwqDTF.png)
+![](https://i.imgur.com/S9t96g5.png)
 
 * Pop up de pedido de alteração feito pelo cliente (Feito por Feito por [Leonardo Marinaro](https://github.com/LeoMarinaro))
 
