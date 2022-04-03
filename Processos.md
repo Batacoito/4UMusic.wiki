@@ -2,7 +2,7 @@ Cadastramento:
 
 ![](https://imgur.com/iRb2CQm.jpeg)
 
-Utilização:
+Solicitação:
 
 ![](https://imgur.com/RVVpRBI.jpeg)
 
