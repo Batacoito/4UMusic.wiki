@@ -4,7 +4,7 @@ Cadastro:
 
 Solicitação:
 
-![](https://imgur.com/k4GSEeM.jpeg)
+![](https://imgur.com/mMPLmcF.jpeg)
 
 Cancelamento solicitante:
 
