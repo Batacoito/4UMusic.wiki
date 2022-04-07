@@ -6,19 +6,19 @@
 
 ![](https://imgur.com/mMPLmcF.jpeg)
 
-Cancelamento solicitante:
+* Cancelamento solicitante:
 
 ![](https://imgur.com/C7mqKSH.jpeg)
 
-Alteração:
+* Alteração:
 
 ![](https://imgur.com/ylMaLGM.jpeg)
 
-Prestador termina serviço:
+* Prestador termina serviço:
 
 ![](https://imgur.com/szeNRry.jpeg)
 
-Prestador cancela serviço:
+* Prestador cancela serviço:
 
 ![](https://imgur.com/2WdHg09.jpeg)
 
