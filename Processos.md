@@ -1,8 +1,8 @@
-Cadastro:
+* Cadastro:
 
 ![](https://imgur.com/k4GSEeM.jpeg)
 
-Solicitação:
+* Solicitação:
 
 ![](https://imgur.com/mMPLmcF.jpeg)
 
