@@ -2,6 +2,7 @@
 
 * [Home](https://github.com/Batacoito/4UMusic/wiki)
 * [Processos](https://github.com/Batacoito/4UMusic/wiki/Processos)
+* [Casos de Usos]
 
 **Protótipos**
 * [Tela Inicial/ Cadastro/ Login](https://github.com/Batacoito/4UMusic/wiki/Tela-Inicial--Cadastro--Login)
