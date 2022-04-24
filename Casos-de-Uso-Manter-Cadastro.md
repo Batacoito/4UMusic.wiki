@@ -1,41 +1,42 @@
 
 ### Cadastro
-1. O Sistema apresenta duas opções de cadastro para o cliente/prestador:<br/>
-       - Cadastro como cliente<br/>
-       - Cadastro como prestador<br/>
+<pre>
+1. O Sistema apresenta duas opções de cadastro para o cliente/prestador:
+       - Cadastro como cliente
+       - Cadastro como prestador
 2. O cliente/prestador escolhe qual vai ser o tipo de cadastro dele.
 3. O Sistema com base na informação do tipo de cadastro dele, vai retornar um formulário para ser preenchido com os dados:<br/>
-       • Cliente:<br/>
-               - Nome (editável)<br/>
-               - Endereço (editável)<br/>
-               - CPF/CNPJ (editável)<br/>
-               - Username (editável)<br/>
-               - Email (editável) <br/>
-               - Senha (editável)<br/>
-               - Confirmação de senha (editável)<br/>
-       • Prestador:<br/>
-               - O Sistema pergunta para o prestador, se ele vai se cadastrar como um grupo ou prestador individual.<br/>
-               - O Prestador responde ao formulário<br/>
-               - O Sistema Envia um formulário com base na informação fornecida pelo Prestador:<br/>
-                       o Grupo:<br/>
-                               - Nome do grupo (editável)<br/>
-                               - Número de integrantes (editável)<br/>
-                               - Email (editável)<br/>
-                               - Estilo Musical (editável) <br/>
-                               - Localização (editável)<br/>
-                               - Senha (editável)<br/>
-                               - Preço/hora (editável)<br/>
-                        o Sozinho:<br/>
-                               - Nome (editável) <br/>
-                               - Endereço (editável) <br/>
-                               - CPF/CNPJ (editável)<br/>
-                               - Username (editável)<br/>
-                               - Email (editável) <br/>
-                               - Senha (editável)<br/>
-                               - Confirmação de senha (editável)<br/>
-                               - Nome artístico (editável)<br/>
-                               - Estilo Musical (editável)<br/>
-                               - Localização (editável)<br/>
+       • Cliente:
+               - Nome (editável)
+               - Endereço (editável)<
+               - CPF/CNPJ (editável)
+               - Username (editável)
+               - Email (editável) 
+               - Senha (editável)
+               - Confirmação de senha (editável)
+       • Prestador:
+               - O Sistema pergunta para o prestador, se ele vai se cadastrar como um grupo ou prestador individual.
+               - O Prestador responde ao formulário
+               - O Sistema Envia um formulário com base na informação fornecida pelo Prestador:
+                       o Grupo:
+                               - Nome do grupo (editável)
+                               - Número de integrantes (editável)
+                               - Email (editável)
+                               - Estilo Musical (editável)
+                               - Localização (editável)
+                               - Senha (editável)
+                               - Preço/hora (editável)
+                        o Sozinho:
+                               - Nome (editável)
+                               - Endereço (editável) 
+                               - CPF/CNPJ (editável)
+                               - Username (editável)
+                               - Email (editável) 
+                               - Senha (editável)
+                               - Confirmação de senha (editável)
+                               - Nome artístico (editável)
+                               - Estilo Musical (editável)
+                               - Localização (editável)
                                - Preço/hora (editável)
 
 
@@ -55,3 +56,4 @@
 2. O Cliente/Prestador preenche o formulário de login e devolve para o sistema
 3. O sistema verifica os dados recebidos
 4. O Sistema libera o acesso para o Cliente/Prestador
+</pre>
