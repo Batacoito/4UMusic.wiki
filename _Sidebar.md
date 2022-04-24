@@ -16,3 +16,6 @@
 * [Prestador - Proposta Festa/ Proposta Alteração](https://github.com/Batacoito/4UMusic/wiki/Propostas-Prestador)
 * [Pós-Pagamento](https://github.com/Batacoito/4UMusic/wiki/P%C3%B3s-Pagamento)
 * [Presença](https://github.com/Batacoito/4UMusic/wiki/Presen%C3%A7a)
+
+**Casos de Uso**
+* [Presença](https://github.com/Batacoito/4UMusic/wiki/Casos-de-Uso-Manter-Cadastro)
