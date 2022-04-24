@@ -20,3 +20,4 @@
 **Casos de Uso**
 * [Manter Cadastro - Rafael Carraro](https://github.com/Batacoito/4UMusic/wiki/Casos-de-Uso---Manter-Cadastro)
 * [Reservar Prestador - Kawê Carvalho](https://github.com/Batacoito/4UMusic/wiki/Casos-de-Uso---Reservar-Prestador)
+* [Pagamentos - Pedro Merces](https://github.com/Batacoito/4UMusic/wiki/Casos-de-Uso---Pagamentos)
