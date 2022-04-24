@@ -1,4 +1,4 @@
-
+### (Feito por [Rafael Carraro](https://github.com/rcarraro))
 ### Cadastro
 <pre>
 1. O Sistema apresenta duas opções de cadastro para o cliente/prestador:
