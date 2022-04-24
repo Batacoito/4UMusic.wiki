@@ -1,4 +1,4 @@
-Adiantamento
+### **Adiantamento**
 
 Pré-condição:  O solicitante encontrou uma banda desejada na busca e ambos aceitaram a proposta.
 1)	O solicitante tem seu acesso à plataforma bloqueado até que o adiantamento seja pago.
@@ -27,7 +27,7 @@ Pré-condição:  O solicitante encontrou uma banda desejada na busca e ambos ac
 Pós-condição: O adiantamento foi realizado e, agora, o solicitante tem seu aplicativo desbloqueado, podendo assim utilizar todas as funções e o prestador tem a confirmação definitiva do evento.
 
 <br/>
-Pagamento
+<h3><b>Pagamento<b/><h3/>
 
 Pré-condição: O evento foi finalizado e a presença do prestador foi confirmada.
 
