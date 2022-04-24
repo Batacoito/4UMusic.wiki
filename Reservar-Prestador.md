@@ -1,6 +1,6 @@
 | Cliente | Sistema |
 | --- | --- |
-| 1. O Cliente solicita uma busca pelo prestador; | 2. O sistema pergunta ao cliente o estilo musical desejado; |
+| 1. O Cliente solicita uma busca pelo prestador; | 2. O sistema pergunta ao cliente o estilo musical e a categoria desejados; |
 | 3. O Cliente informa o estilo musical ao sistema; | 4. O sistema recebe as informações e mostra as opções de prestadores; |
 | 5. O Cliente seleciona um dos prestadores; | 6. O sistema exibe as informações sobre o prestador; |
 | 7. O Cliente solicita uma reserva de prestador; | 8. O sistema pergunta em qual festa o cliente gostaria de reservar; |
