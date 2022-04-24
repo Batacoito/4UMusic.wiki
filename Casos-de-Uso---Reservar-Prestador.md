@@ -12,4 +12,4 @@
 | 12. O Cliente recebe a confirmação e aguarda a avaliação da proposta. |
 
 
-* O sistema vai esperar a avaliação de proposta, que será feita pelo prestador escolhido.
+* O sistema vai esperar o prestador solicitado avaliar a proposta
