@@ -5,5 +5,5 @@
 | 5. O Cliente seleciona um dos prestadores; | 6. O sistema exibe as informações sobre o prestador; |
 | 7. O Cliente solicita uma reserva de prestador; | 8. O sistema pergunta em qual festa o cliente gostaria de reservar; |
 | 9. O Cliente informa a festa desejada; | 9. O sistema solicita informações de horário de entrada, saída e tempo de intervalo; |
-| 10. O Cliente preenche essas informações e envia ao sistema; | 11. O sistema analisa as informações e envia uma mensagem de confirmação para o cliente e uma avaliação de proposta para o prestador solicitado; |
+| 10. O Cliente preenche essas informações e envia ao sistema; | 11. O sistema guarda as informações e envia uma mensagem de confirmação para o cliente e uma avaliação de proposta para o prestador solicitado; |
 | 12. O Cliente recebe a confirmação e aguarda a avaliação da proposta. |
