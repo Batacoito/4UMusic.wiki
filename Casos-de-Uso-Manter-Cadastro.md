@@ -8,7 +8,7 @@
 3. O Sistema com base na informação do tipo de cadastro dele, vai retornar um formulário para ser preenchido com os dados:<br/>
        • Cliente:
                - Nome (editável)
-               - Endereço (editável)<
+               - Endereço (editável)
                - CPF/CNPJ (editável)
                - Username (editável)
                - Email (editável) 
