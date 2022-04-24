@@ -18,4 +18,4 @@
 * [Presença](https://github.com/Batacoito/4UMusic/wiki/Presen%C3%A7a)
 
 **Casos de Uso**
-* [Manter Cadastro](https://github.com/Batacoito/4UMusic/wiki/Casos-de-Uso-Manter-Cadastro)
+* [Manter Cadastro - Rafael Carraro](https://github.com/Batacoito/4UMusic/wiki/Casos-de-Uso-Manter-Cadastro)
