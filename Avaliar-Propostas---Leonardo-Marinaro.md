@@ -1,3 +1,4 @@
+| --- | --- |
 | Nome | Avaliar Propostas |
 | Descrição | O prestador avalia as propostas feitas pelo cliente, e decide se vai aceitar ou não |
 | Ator | Prestador |
