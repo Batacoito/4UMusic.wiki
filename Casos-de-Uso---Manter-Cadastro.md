@@ -55,7 +55,8 @@ Pré-condição: O Cliente/Prestador já se cadastrou no aplicativo.
        - Senha (editável)
 2. O Cliente/Prestador preenche o formulário de login e devolve para o sistema
 3. O sistema verifica os dados recebidos
-4. O Sistema libera o acesso para o Cliente/Prestador
+4. Se a senha estiver correta o Sistema libera o acesso para o Cliente/Prestador.
+5. Se a senha estiver incorreta o Sistema retorna uma mensagem de senha incorreta, possuindo novamente o formulário de login.
 Pós-condição: O Cliente/Prestador agora consegue pedir/prestar um serviço.
 
 </pre>
