@@ -1,4 +1,4 @@
-![](https://imgur.com/a/5pOeN7H)
+![](https://imgur.com/7oCwxr9)
 
 • Fluxo Principal
         1.    O prestador solicita ver as propostas
