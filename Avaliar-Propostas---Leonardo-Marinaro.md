@@ -1,5 +1,6 @@
-| Nome | Avaliar Propostas |
+| Título | Explicação |
 | --- | --- |
+| Nome | Avaliar Propostas |
 | Descrição | O prestador avalia as propostas feitas pelo cliente, e decide se vai aceitar ou não |
 | Ator | Prestador |
 | Pré-Condição | O cliente já deve ter tentado reservar prestador |
