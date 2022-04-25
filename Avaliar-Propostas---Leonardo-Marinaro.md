@@ -5,6 +5,7 @@ Pré-Condição: O cliente já deve ter tentado reservar prestador
 Pós-Condição: Notifica o cliente sobre a resposta da proposta
 
 • Fluxo Principal
+
         1.    O prestador solicita ver as propostas
         2.    O sistema mostra as propostas
         3.    O prestador seleciona uma proposta de festa
@@ -15,6 +16,7 @@ Pós-Condição: Notifica o cliente sobre a resposta da proposta
         8.    O sistema notifica o cliente
 
 • Fluxo Alternativo
+
        3a.    O prestador seleciona uma proposta de alteração
        3a1.   O sistema mostra a descrição da proposta de alteração
        3a2.   O prestador aceita a proposta de alteração
