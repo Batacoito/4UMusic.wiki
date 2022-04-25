@@ -1,4 +1,8 @@
-![](https://imgur.com/7oCwxr9)
+Nome: Avaliar Propostas
+Descrição: O prestador avalia as propostas feitas pelo cliente, e decide se vai aceitar ou não
+Ator: Prestador:
+Pré-Condição: O cliente já deve ter tentado reservar prestador
+Pós-Condição: Notifica o cliente sobre a resposta da proposta
 
 • Fluxo Principal
         1.    O prestador solicita ver as propostas
