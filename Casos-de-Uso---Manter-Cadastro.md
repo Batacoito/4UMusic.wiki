@@ -1,5 +1,6 @@
 <pre>
 ### Cadastro
+Pré-condição: O Cliente/Prestador abriu o aplicativo.
 1. O Sistema apresenta duas opções de cadastro para o cliente/prestador:
        - Cadastro como cliente
        - Cadastro como prestador
@@ -45,14 +46,16 @@
 9. O cliente/prestador devolve o formulário preenchido para o Sistema
 10. O Sistema verifica os dados e o Código.
 11. O Sistema finaliza o Cadastro de usuário.
+Pós-condição: O cadastro foi realizado e agora o Cliente/Prestador consegue acessar o aplicativo.
 
 ### Login
+Pré-condição: O Cliente/Prestador já se cadastrou no aplicativo.
 1. O Sistema Envia um formulário para o Cliente/Prestador solicitando: 
        - Username (editável)
        - Senha (editável)
 2. O Cliente/Prestador preenche o formulário de login e devolve para o sistema
 3. O sistema verifica os dados recebidos
 4. O Sistema libera o acesso para o Cliente/Prestador
-
+Pós-condição: O Cliente/Prestador agora consegue pedir/prestar um serviço.
 
 </pre>
