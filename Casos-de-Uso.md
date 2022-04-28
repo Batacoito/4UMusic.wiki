@@ -1,2 +1,2 @@
 Casos de Uso
-![](https://imgur.com/RCnCsc2.jpeg)
+![](https://imgur.com/1L95Vd6.png)
