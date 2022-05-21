@@ -24,4 +24,4 @@
 * [Avaliar Porpostas - Leonardo Marinaro](https://github.com/Batacoito/4UMusic/wiki/Avaliar-Propostas---Leonardo-Marinaro)
 
 **Diagramas**
-* [Classes]()
+* [Classes](https://github.com/Batacoito/4UMusic/wiki/Diagramas)
