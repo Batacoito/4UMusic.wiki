@@ -1,3 +1,9 @@
+![](https://cdn.discordapp.com/attachments/689597124874469377/977684287056920686/unknown.png)
+
+
+
+
+
 Dicionário:
 
 Classe Solicitante:
