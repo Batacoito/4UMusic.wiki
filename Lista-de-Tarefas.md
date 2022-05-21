@@ -20,7 +20,10 @@
 * Comprova presença;
 * Cancela serviços;
 
+******************************************************************************************************
+
 ### Empresa ### 
 
 * Administra pagamentos;
 * Notifica solicitante e prestador;
+* Administra festa e solicitações;
