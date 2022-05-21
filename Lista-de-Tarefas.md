@@ -27,3 +27,4 @@
 * Administra pagamentos;
 * Notifica solicitante e prestador;
 * Administra festa e solicitações;
+* Verifica prestadores disponíveis;
