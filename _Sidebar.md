@@ -3,6 +3,7 @@
 * [Home](https://github.com/Batacoito/4UMusic/wiki)
 * [Processos](https://github.com/Batacoito/4UMusic/wiki/Processos)
 * [Casos de Usos](https://github.com/Batacoito/4UMusic/wiki/Casos-de-Uso)
+* [Lista de Tarefas]()
 
 **Protótipos**
 * [Tela Inicial/ Cadastro/ Login](https://github.com/Batacoito/4UMusic/wiki/Tela-Inicial--Cadastro--Login)
