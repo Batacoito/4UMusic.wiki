@@ -63,4 +63,4 @@ Pré-condição: O Cliente/Prestador abriu o aplicativo e, clicou na tela inicia
 7. O Sistema envia um formulário de verificação de email para o Cliente/Prestador. 
 </pre>
 Página de validação da conta.<br>
-![](https://imgur.com/undefined.png)<br>
+![](https://imgur.com/I8ilKg9.png)<br>
