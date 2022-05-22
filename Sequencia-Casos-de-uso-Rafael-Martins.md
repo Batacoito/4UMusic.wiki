@@ -42,17 +42,17 @@ Pré-condição: O Cliente/Prestador abriu o aplicativo e, clicou na tela inicia
                   - Localização (editável)
                   - Preço/hora (editável)
 </pre>
-- Valores para o Cliente.
-![Valores para o Cliente](https://imgur.com/A3bY1Kb.png)
-- Opções caso você seja um prestador.
-![Opções caso você seja um prestador](https://imgur.com/cO9zARN.png)
-- Valores para o Prestador em Grupo.
-![Valores para o Prestador em Grupo](https://imgur.com/wquHXV7.png)
-- Área para colocar a imagem do Prestador.
-![Área para colocar a imagem do Prestador.](https://imgur.com/JmfZnBK.png)
-- Valores para o Prestador individual.
-![Valores para o Prestador individual.](https://imgur.com/5Z4Sc7r.png)
-- Parte 2 dos valores para o Prestador individual.
-![Parte 2 dos valores para o Prestador individual.](https://imgur.com/zHExq5u.png)
-- Área para colocar a imagem do Prestador.
-![Área para colocar a imagem do Prestador.](https://imgur.com/jbq4asd.png)
+- Valores para o Cliente.<br>
+![Valores para o Cliente](https://imgur.com/A3bY1Kb.png)<br>
+- Opções caso você seja um prestador.<br>
+![Opções caso você seja um prestador](https://imgur.com/cO9zARN.png)<br>
+- Valores para o Prestador em Grupo.<br>
+![Valores para o Prestador em Grupo](https://imgur.com/wquHXV7.png)<br>
+- Área para colocar a imagem do Prestador.<br>
+![Área para colocar a imagem do Prestador.](https://imgur.com/JmfZnBK.png)<br>
+- Valores para o Prestador individual.<br>
+![Valores para o Prestador individual.](https://imgur.com/5Z4Sc7r.png)<br>
+- Parte 2 dos valores para o Prestador individual.<br>
+![Parte 2 dos valores para o Prestador individual.](https://imgur.com/zHExq5u.png)<br>
+- Área para colocar a imagem do Prestador.<br>
+![Área para colocar a imagem do Prestador.](https://imgur.com/jbq4asd.png)<br>
