@@ -31,4 +31,4 @@
 * [Kawe]
 * [Leo]
 * [Pedro]
-* [Rafa]
+* [Sequencia de casos de uso Rafael Martins](https://github.com/Batacoito/4UMusic/wiki/Sequencia-Casos-de-uso-Rafael-Martins)
