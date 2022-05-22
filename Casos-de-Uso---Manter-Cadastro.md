@@ -1,6 +1,6 @@
 <pre>
 ### Cadastro
-Pré-condição: O Cliente/Prestador abriu o aplicativo.
+Pré-condição: O Cliente/Prestador abriu o aplicativo e, clicou na tela inicial no botão de cadastro.
 1. O Sistema apresenta duas opções de cadastro para o cliente/prestador:
        - Cadastro como cliente
        - Cadastro como prestador
@@ -49,7 +49,7 @@ Pré-condição: O Cliente/Prestador abriu o aplicativo.
 Pós-condição: O cadastro foi realizado e agora o Cliente/Prestador consegue acessar o aplicativo.
 
 ### Login
-Pré-condição: O Cliente/Prestador já se cadastrou no aplicativo.
+Pré-condição: O Cliente/Prestador abriu o aplicativo, já está cadastrado e selecionou na tela de inicio a opção Login.
 1. O Sistema Envia um formulário para o Cliente/Prestador solicitando: 
        - Username (editável)
        - Senha (editável)
