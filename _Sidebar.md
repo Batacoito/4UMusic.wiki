@@ -26,3 +26,9 @@
 
 **Diagramas**
 * [Classes](https://github.com/Batacoito/4UMusic/wiki/Diagramas)
+
+**Sequencia Casos de uso**
+* [Kawe]
+* [Leo]
+* [Pedro]
+* [Rafa]
