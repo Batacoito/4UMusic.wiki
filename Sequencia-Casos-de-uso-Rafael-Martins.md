@@ -85,4 +85,13 @@ Pré-condição: O Cliente/Prestador abriu o aplicativo, já está cadastrado e 
        - Senha (editável)
 </pre>
 Formulário de Login, tanto do Prestador quanto do Cliente. <br>
-![](https://imgur.com/sip2UT1.png)<br>
+![](https://imgur.com/sip2UT1.png).<br>
+<pre>
+2. O Cliente/Prestador preenche o formulário de login e devolve para o sistema
+3. O sistema verifica os dados recebidos
+4. Se a senha estiver correta o Sistema libera o acesso para o Cliente/Prestador.
+</pre>
+Tela de Entrada do Cliente.<br>
+![](https://imgur.com/em3Ht2t.png).<br>
+Tela de Entrada do Prestador.<br>
+![](https://imgur.com/praO8EH.png).<br>
