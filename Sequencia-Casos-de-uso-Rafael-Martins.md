@@ -72,3 +72,17 @@ Página de validação da conta, tanto do prestador, quanto do Cliente.<br>
 </pre>
 Finalização do cadastro, tanto do prestador quanto do Cliente.<br>
 ![](https://imgur.com/eYswL50.png)<br>
+
+<br>
+<br>
+<br>
+------------------------------------------------------------------------------------------------
+<pre>
+### Login
+Pré-condição: O Cliente/Prestador abriu o aplicativo, já está cadastrado e selecionou na tela de inicio a opção Login.
+1. O Sistema Envia um formulário para o Cliente/Prestador solicitando: 
+       - Username (editável)
+       - Senha (editável)
+</pre>
+Formulário de Login, tanto do Prestador quanto do Cliente. <br>
+![](https://imgur.com/sip2UT1.png)<br>
