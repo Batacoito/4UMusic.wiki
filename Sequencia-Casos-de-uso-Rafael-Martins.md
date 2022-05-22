@@ -56,3 +56,11 @@ Pré-condição: O Cliente/Prestador abriu o aplicativo e, clicou na tela inicia
 ![Parte 2 dos valores para o Prestador individual.](https://imgur.com/zHExq5u.png)<br>
 - Área para colocar a imagem do Prestador.<br>
 ![Área para colocar a imagem do Prestador.](https://imgur.com/jbq4asd.png)<br>
+<pre>
+4. O cliente/prestador devolve o formulário preenchido para o Sistema.
+5. O Sistema verifica os dados.
+6. O Sistema envia um e-mail para o Cliente/Prestador com o Código que deve ser utilizado para preencher o formulário de verificação de e-mail. 
+7. O Sistema envia um formulário de verificação de email para o Cliente/Prestador. 
+</pre>
+Página de validação da conta.<br>
+![](https://imgur.com/undefined.png)<br>
