@@ -92,3 +92,8 @@ Tela de Entrada do Cliente.<br>
 ![](https://imgur.com/em3Ht2t.png)<br>
 Tela de Entrada do Prestador.<br>
 ![](https://imgur.com/praO8EH.png)<br>
+<pre>
+5. Se a senha estiver incorreta o Sistema retorna uma mensagem de senha incorreta, possuindo novamente o formulário de login.
+</pre>
+Formulário de Login, tanto do Prestador quanto do Cliente. <br>
+![](https://imgur.com/sip2UT1.png)<br>
