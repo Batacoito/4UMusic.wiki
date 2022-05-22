@@ -62,5 +62,13 @@ Pré-condição: O Cliente/Prestador abriu o aplicativo e, clicou na tela inicia
 6. O Sistema envia um e-mail para o Cliente/Prestador com o Código que deve ser utilizado para preencher o formulário de verificação de e-mail. 
 7. O Sistema envia um formulário de verificação de email para o Cliente/Prestador. 
 </pre>
-Página de validação da conta.<br>
+Página de validação da conta, tanto do prestador, quanto do Cliente.<br>
 ![](https://imgur.com/I8ilKg9.png)<br>
+<pre>
+8. O Cliente/Prestador verifica o seu e-mail e preenche o formulário com o Código informado. 
+9. O cliente/prestador devolve o formulário preenchido para o Sistema
+10. O Sistema verifica os dados e o Código.
+11. O Sistema finaliza o Cadastro de usuário.
+</pre>
+Finalização do cadastro, tanto do prestador quanto do Cliente.<br>
+![](https://imgur.com/eYswL50.png)<br>
