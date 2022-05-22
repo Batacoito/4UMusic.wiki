@@ -73,9 +73,6 @@ Página de validação da conta, tanto do prestador, quanto do Cliente.<br>
 Finalização do cadastro, tanto do prestador quanto do Cliente.<br>
 ![](https://imgur.com/eYswL50.png)<br>
 
-<br>
-<br>
-<br>
 ------------------------------------------------------------------------------------------------
 <pre>
 ### Login
