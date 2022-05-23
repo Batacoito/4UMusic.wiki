@@ -29,6 +29,6 @@
 
 **Sequencia Casos de uso**
 * [Kawe]
-* [Leo]
+* [Sequencia de casos de uso Leonardo Marinaro](https://github.com/Batacoito/4UMusic/wiki/Sequencia-de-Casos-de-Uso-Leonardo)
 * [Pedro]
 * [Sequencia de casos de uso Rafael Martins](https://github.com/Batacoito/4UMusic/wiki/Sequencia-Casos-de-uso-Rafael-Martins)
