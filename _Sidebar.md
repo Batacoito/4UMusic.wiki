@@ -28,7 +28,7 @@
 * [Classes](https://github.com/Batacoito/4UMusic/wiki/Diagramas)
 
 **Sequencia Casos de uso**
-* [Kawe]
+* [Sequência de casos de uso Reservar Prestador](https://github.com/Batacoito/4UMusic/wiki/Sequ%C3%AAncia-de-Caso-de-Uso---Reservar-Prestador)
 * [Sequencia de casos de uso Leonardo Marinaro](https://github.com/Batacoito/4UMusic/wiki/Sequencia-de-Casos-de-Uso-Leonardo)
 * [Pedro]
 * [Sequencia de casos de uso Rafael Martins](https://github.com/Batacoito/4UMusic/wiki/Sequencia-Casos-de-uso-Rafael-Martins)
