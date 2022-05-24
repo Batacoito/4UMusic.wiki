@@ -30,5 +30,5 @@
 **Sequencia Casos de uso**
 * [Sequência de casos de uso Reservar Prestador](https://github.com/Batacoito/4UMusic/wiki/Sequ%C3%AAncia-de-Caso-de-Uso---Reservar-Prestador)
 * [Sequencia de casos de uso Leonardo Marinaro](https://github.com/Batacoito/4UMusic/wiki/Sequencia-de-Casos-de-Uso-Leonardo)
-* [Pedro]
+* [Sequência de casos de uso Pedro Mercês https://github.com/Batacoito/4UMusic/wiki/Sequência-de-casos-de-uso-Pedro-Mercês]
 * [Sequencia de casos de uso Rafael Martins](https://github.com/Batacoito/4UMusic/wiki/Sequencia-Casos-de-uso-Rafael-Martins)
