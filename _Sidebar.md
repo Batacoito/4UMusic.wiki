@@ -36,3 +36,5 @@
 **Casos de uso 2.0**
 * [Casos de uso](https://github.com/Batacoito/4UMusic/wiki/Casos-de-uso-2.0)
 * [Sequência de casos de uso Cancelar Solicitações](https://github.com/Batacoito/4UMusic/wiki/Cancelar-solicita%C3%A7%C3%A3o)
+
+**Casos de uso 3.0 (Leonardo e Guilherme)**
