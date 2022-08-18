@@ -1,5 +1,4 @@
-* Para realizar essa operação, o cliente deve ter criado pelo menos uma festa e deixa-lá registrada.
-
+* Para realizar essa operação, o prestador deve ter aceitado a presença em algum evento.
 
 | Cliente/Prestador | Sistema |
 | --- | --- |
