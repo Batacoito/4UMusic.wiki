@@ -1,5 +1,8 @@
 * Para realizar essa operação, o prestador deve ter aceitado a presença em algum evento.
+
 <h1> Fluxo Principal <h1>
+
+
 | Cliente/Prestador | Sistema |
 | --- | --- |
 | 1. O Prestador solicita acesso aos shows; | 2. O sistema fornece as opções dos shows; |
