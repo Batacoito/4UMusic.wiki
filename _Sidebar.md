@@ -33,7 +33,7 @@
 * [Sequência de casos de uso Pedro Mercês](https://github.com/Batacoito/4UMusic/wiki/Sequência-de-casos-de-uso-Pedro-Mercês)
 * [Sequencia de casos de uso Rafael Martins](https://github.com/Batacoito/4UMusic/wiki/Sequencia-Casos-de-uso-Rafael-Martins)
 
-**Casos de uso 2.0**
+**Casos de uso 2.0 (Pedro Paizam, Enzo Pellegrini, Rafael Carraro e Kawê)**
 * [Casos de uso](https://github.com/Batacoito/4UMusic/wiki/Casos-de-uso-2.0)
 * [Sequência de casos de uso Cancelar Solicitações](https://github.com/Batacoito/4UMusic/wiki/Cancelar-solicita%C3%A7%C3%A3o)
 
