@@ -20,4 +20,4 @@
 |1. O Prestador solicita acesso aos shows; | 2. O sistema fornece as opções dos shows; |
 |3. O Prestador seleciona um dos shows; | 4. O sistema exibe as informações do show selecionado; |
 |5. O Prestador solicita um cancelamento do show; | 6. O sistema pede confirmação para o cancelamento do show; |
-|7a. O Prestador cancela a solicitação de cancelamento; | 8. O sistema retorna para a aba de informações do show selecionado ;|
+|7a. O Prestador cancela a solicitação de cancelamento; | 8a. O sistema retorna para a aba de informações do show selecionado ;|
