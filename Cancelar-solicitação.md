@@ -1,7 +1,7 @@
-* Para realizar essa operação, o prestador deve ter aceitado a presença em algum evento.
 
 <h1> Fluxo Principal <h1>
 
+* Para realizar essa operação, o prestador deve ter aceitado a presença em algum evento.
 
 | Cliente/Prestador | Sistema |
 | --- | --- |
