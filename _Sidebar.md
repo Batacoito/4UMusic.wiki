@@ -34,7 +34,6 @@
 * [Sequencia de casos de uso Rafael Martins](https://github.com/Batacoito/4UMusic/wiki/Sequencia-Casos-de-uso-Rafael-Martins)
 
 **Casos de uso 2.0 (Pedro Paizam, Enzo Pellegrini, Rafael Carraro e Kawê)**
-* [Integrantes](https://github.com/Batacoito/4UMusic/wiki/Nomes-dos-Integrantes-do-Grupo)
 * [Casos de uso](https://github.com/Batacoito/4UMusic/wiki/Casos-de-uso-2.0)
 * [Sequência de casos de uso Cancelar Solicitações](https://github.com/Batacoito/4UMusic/wiki/Cancelar-solicita%C3%A7%C3%A3o)
 
