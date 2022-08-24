@@ -38,6 +38,6 @@
 * [Casos de uso](https://github.com/Batacoito/4UMusic/wiki/Casos-de-uso-2.0)
 
 
-**Casos de uso 3.0 (Leonardo e Guilherme/Pedro Paizam, Enzo Pellegrini, Rafael Carraro e Kawê)**
+**Casos de uso 3.0 (Leonardo e Guilherme)**
 * [Casos de uso](https://github.com/Batacoito/4UMusic/wiki/Casos-de-Uso-3.0)
 * [Caso de uso - Comprovar Presença](https://github.com/Batacoito/4UMusic/wiki/Sequ%C3%AAncia-de-Caso-de-Uso---Comprovar-Presen%C3%A7a)
