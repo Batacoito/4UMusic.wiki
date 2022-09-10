@@ -27,7 +27,7 @@
 **Diagramas**
 * [Classes](https://github.com/Batacoito/4UMusic/wiki/Diagramas)
 * [Classes - Leo e Guilherme](https://github.com/Batacoito/4UMusic/wiki/Diagrama)
-* [Classes - Leo e Guilherme](https://github.com/Batacoito/4UMusic/wiki/Diagrama-de-clasess)
+* [Classes - Enzo, Kawe, Pedro e Rafael](https://github.com/Batacoito/4UMusic/wiki/Diagrama-de-clasess)
 
 **Sequencia Casos de uso**
 * [Sequência de casos de uso Reservar Prestador](https://github.com/Batacoito/4UMusic/wiki/Sequ%C3%AAncia-de-Caso-de-Uso---Reservar-Prestador)
