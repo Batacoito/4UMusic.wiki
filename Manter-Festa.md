@@ -12,6 +12,7 @@ Fluxo Alternativo - Cancelamento da Festa:
 | --- | --- |
 | 1a. O Cliente solicita o cancelamento da festa; | 2a. O sistema pede a confirmação da alteração; |
 | 3a. O Cliente confirma; | 4a. O sistema confirma o cancelamento e notifica o prestador caso haja um; |
+
 Fluxo Alternativo - Atualização da Festa:
 
 | Cliente | Sistema |
