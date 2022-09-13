@@ -17,10 +17,10 @@ Fluxo Alternativo - Atualização da Festa:
 
 | Cliente | Sistema |
 | --- | --- |
-| 1a. O Cliente solicita a alteração dos dados; | 2a. O sistema pede a confirmação da alteração; |
-| 3a. O Cliente confirma; | 4a. O sistema pergunta qual alteração será feita; |
-| 5a. O Cliente informa qual alteração será feita; | 6a. O sistema pergunta o que será alterado; |
-| 7a. O Cliente informa a alteração; | 8a. O sistema salva e pede a confirmação do prestador caso haja um; |
+| 1b. O Cliente solicita a alteração dos dados; | 2b. O sistema pede a confirmação da alteração; |
+| 3b. O Cliente confirma; | 4b. O sistema pergunta qual alteração será feita; |
+| 5b. O Cliente informa qual alteração será feita; | 6b. O sistema pergunta o que será alterado; |
+| 7b. O Cliente informa a alteração; | 8b. O sistema salva e pede a confirmação do prestador caso haja um; |
 
 * O sistema vai esperar o prestador solicitado confirmar a alteração
 
