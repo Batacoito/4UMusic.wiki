@@ -38,7 +38,7 @@
 
 **Casos de uso 2.0 (Pedro Paizam, Enzo Pellegrini, Rafael Carraro e Kawê)**
 * [Casos de uso](https://github.com/Batacoito/4UMusic/wiki/Casos-de-uso-2.0)
-* [Casos de uso](https://www.google.com.br/search?q=caso+de+uso&source=hp&ei=zBAhY-3sOoK85OUPoYKLqAo&iflsig=AJiK0e8AAAAAYyEe3MeP0SjFWrtlVrgS10ThAC0On-nd&ved=0ahUKEwjtgu7U9JL6AhUCHrkGHSHBAqUQ4dUDCAc&uact=5&oq=caso+de+uso&gs_lcp=Cgdnd3Mtd2l6EAMyCwgAEIAEELEDEIMBMgUIABCABDIFCAAQgAQyBQgAEIAEMgUIABCABDIFCAAQgAQyBQgAEIAEMgUIABCABDIFCAAQgAQyBQgAEIAEOhEILhCABBCxAxCDARDHARDRAzoUCC4QgAQQsQMQgwEQxwEQ0QMQ1AI6CAguELEDEIMBOgQIABADOgUILhCABDoOCC4QsQMQgwEQxwEQ0QM6DggAEIAEELEDEIMBEMkDOgUIABCSAzoICAAQsQMQgwE6CAgAEIAEELEDOgsILhCABBCxAxCDAToICC4QgAQQsQNQrARYzA5gzRNoAXAAeAGAAYYEiAHgC5IBBzguMi41LTGYAQCgAQGwAQA&sclient=gws-wiz)
+* [Casos de uso](https://github.com/Batacoito/4UMusic/wiki/Casos-de-Uso---Cadastro)
 
 
 **Casos de uso 3.0 (Leonardo e Guilherme)**
