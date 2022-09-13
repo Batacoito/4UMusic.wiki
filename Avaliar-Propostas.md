@@ -1,4 +1,4 @@
-Fluxo Principal
+* **Fluxo Principal**
 
 1.Prestador acessa a página de propostas.
 
@@ -12,7 +12,7 @@ Fluxo Principal
 
 6.Va para o caso de uso Aceitar Proposta
 
-Fluxo Secundário
+* **Fluxo Secundário**
 
 5.1.Prestador nega a proposta de festa
 
@@ -30,7 +30,7 @@ Fluxo Secundário
 
 3.3.2.Va para o caso de uso Rejeitar Proposta
 
-Fluxo Excepcional
+* **Fluxo Excepcional**
 
 1.Prestador sai da aba de propostas.
 
