@@ -44,4 +44,4 @@
 * [Casos de uso](https://github.com/Batacoito/4UMusic/wiki/Casos-de-Uso-3.0)
 * [Caso de uso - Comprovar Presença](https://github.com/Batacoito/4UMusic/wiki/Sequ%C3%AAncia-de-Caso-de-Uso---Comprovar-Presen%C3%A7a)
 * [Caso de uso - Avaliar Proposta]
-* [Caso de uso - Manter Festa]
+* [Caso de uso - Manter Festa](https://github.com/Batacoito/4UMusic/wiki/Manter-Festa)
