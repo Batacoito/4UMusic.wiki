@@ -35,3 +35,5 @@
 | 7.1b. O cliente realiza as alterações na festa e finaliza | 8.1b. O sistema pede uma confirmação das alterações
 | 9.1b. O cliente não confirma as alterações e cancela | 10.1b. O sistema finaliza o processo e retorna para a tela de vizualização da festa
 
+<h2>Fluxo Alternativo - O Cliente deseja cancelar a festa<h2>
+Ver [Cancelamento de festa]()
