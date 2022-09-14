@@ -8,7 +8,7 @@
 | 5. O cliente seleciona o prestador desejado | 6. O sistema exibe o perfil do prestador selecionado
 | 7. O cliente avalia o perfil do prestador e solicita o serviço | 8. O sistema pede para que o cliente escolha em qual festa deseja reservar
 | 9. O cliente seleciona a festa desejada | 10. O sistema exibe uma tela para o cliente preencher um breve formulário
-| 11. O cliente preenche as informações e envia ao sistema | 12. O sistema confirma a solicitação e envia a proposta ao prestador escolhido 
+| 11. O cliente preenche as informações e envia ao sistema | 12. O sistema confirma a solicitação e envia a proposta ao prestador escolhido ver [Realizar Serviço - Fluxo principal](https://github.com/Batacoito/4UMusic/wiki/Casos-de-Uso-Realizar-Servi%C3%A7o)
 
 <h2>Fluxo Alternativo - Cliente não possui uma festa criada<h2>
 
