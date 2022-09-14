@@ -3,3 +3,4 @@
 
 | Prestador | Sistema |
 | --- | --- |
+| 1. O prestador recebe uma solicitação de serviço | 2. Ver [Solicitar Serviço](https://github.com/Batacoito/4UMusic/wiki/Casos-de-Uso---Solicitar-Servi%C3%A7o)
