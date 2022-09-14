@@ -20,3 +20,14 @@
 | 7a. O cliente solicita adicionar uma nova forma de pagamento (cartão de crédito ou chave pix) | 8a. O sistema solicita um preenchimeto de formulário ao cliente
 | 9a. O cliente preenche o formulário e envia ao sistema | 10a. O sistema valida as informações e pede confirmação 
 | 11a. O cliente não confirma os dados e cancela a operação | 12a. O sistema recebe a mensagem de cancelamento e encerra o processo
+
+<h2>Fluxo Alternativo - Prestador envia informações incorretas no formulário<h2>
+
+| Cliente | Sistema |
+| --- | --- |
+| 1b. O cliente solicita exibir o perfil | 2b. O sistema mostra o perfil do cliente 
+| 3b. O cliente escolhe a opção de pagamentos | 4b. O sistema acessa a aba de pagamentos
+| 5b. O cliente seleciona uma das opções de pagamento | 6b. O sistema informa o método desejado
+| 7b. O cliente solicita adicionar uma nova forma de pagamento (cartão de crédito ou chave pix) | 8b. O sistema solicita um preenchimeto de formulário ao cliente 
+| 9b. O cliente preenche o formulário e envia ao sistema | 10b. O sistema  não valida as informações e pede reeprenchimento do formulário
+| 11b. Ver Fluxo Principal
