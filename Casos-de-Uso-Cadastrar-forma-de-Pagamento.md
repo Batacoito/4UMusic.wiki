@@ -21,7 +21,7 @@
 | 9a. O cliente preenche o formulário e envia ao sistema | 10a. O sistema valida as informações e pede confirmação 
 | 11a. O cliente não confirma os dados e cancela a operação | 12a. O sistema recebe a mensagem de cancelamento e encerra o processo
 
-<h2>Fluxo Alternativo - Prestador envia informações incorretas no formulário<h2>
+<h2>Fluxo Alternativo - Cliente envia informações incorretas no formulário<h2>
 
 | Cliente | Sistema |
 | --- | --- |
