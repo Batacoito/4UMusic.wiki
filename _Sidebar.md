@@ -60,6 +60,6 @@
 * [Caso de uso - Avaliar Proposta](https://github.com/Batacoito/4UMusic/wiki/Avaliar-Propostas)
 * [Caso de uso - Manter Festa](https://github.com/Batacoito/4UMusic/wiki/Manter-Festa)
 
-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
 ***NOVO***
 OI
