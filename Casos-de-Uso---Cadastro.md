@@ -1,4 +1,6 @@
-| Cliente/Prestador | Sistema |
+| Cliente| Sistema |
 | --- | --- |
-| 1. O ator solicita um cadastro ao sistema | 2. O sistema verifica o tipo do usuário |
-| 3. O ator envia qual tipo de usuário quer cadastrar | 4. O sistema recebe as informações |
+| 1. O cliente solicita um cadastro ao sistema | 2. O sistema solicita um preenchimento de formulário para o cadastro do cliente |
+| 3. O cliente preenche o formulário de cadastro e envia as informações para o sistema | 4. O sistema valida as informações e envia um código de confirmação no email do cliente |
+| 5. O cliente digita o código recebido por email e envia ao sistema | 6. O sistema valida o código recebido e confirma o cadastro
+
