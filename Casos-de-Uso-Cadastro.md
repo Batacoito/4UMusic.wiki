@@ -29,15 +29,25 @@
 
 | Prestador | Sistema |
 | --- | --- |
-| 1. O prestador solicita um cadastro ao sistema | 2. O sistema solicita um preenchimento de formulário para o cadastro do prestador |
-| 3. O prestador preenche o formulário de cadastro e envia as informações para o sistema | 4. O sistema disponibiliza a opção de acrescentar uma foto e uma descrição do prestador |
-| 5. O prestador fornece uma descrição junto de sua foto de perfil | 6. O sistema valida todas as informações e envia um código de confirmação no email do prestador |
+| 1. O prestador solicita um cadastro ao sistema | 2. O sistema solicita um preenchimento de formulário para o cadastro do prestadorcomo grupo ou sozinho 
+| 3. O prestador preenche o formulário de cadastro correspondente  e envia as informações para o sistema | 4. O sistema disponibiliza a opção de acrescentar uma foto e uma descrição do prestador 
+| 5. O prestador fornece uma descrição junto de sua foto de perfil | 6. O sistema valida todas as informações e envia um código de confirmação no email do prestador 
 | 7. O prestador digita o código recebido por email e envia ao sistema | 8. O sistema valida o código recebido e confirma o cadastro
 
 <h2>Fluxo Alternativo - Informações já utilizadas para cadastro<h2>
 
 | Prestador | Sistema |
 | --- | --- |
-| 1. O prestador solicita um cadastro ao sistema | 2. O sistema solicita um preenchimento de formulário para o cadastro do prestador |
-| 3. O prestador preenche o formulário de cadastro e envia as informações para o sistema | 4. O sistema verifica que já existe o cadastro solicitado e informa o prestador |
-| 5. O prestador é informado e altera as informações para continuar o cadastro  | 
+| 1a. O prestador solicita um cadastro ao sistema | 2a. O sistema solicita um preenchimento de formulário para o cadastro do prestador como grupo ou sozinho
+| 3a. O prestador preenche o formulário de cadastro correspondente e envia as informações para o sistema | 4a. O sistema verifica que já existe o cadastro solicitado e informa o prestador 
+| 5a. O prestador é informado e altera as informações para continuar o cadastro  | 
+
+<h2>Fluxo Alternativo - Prestador não recebe o código de verificação<h2>
+
+| Prestador | Sistema |
+| --- | --- |
+| 1. O prestador solicita um cadastro ao sistema | 2. O sistema solicita um preenchimento de formulário para o cadastro do prestador como grupo ou sozinho
+| 3. O prestador preenche o formulário de cadastro correspondente  e envia as informações para o sistema | 4. O sistema disponibiliza a opção de acrescentar uma foto e uma descrição do prestador 
+| 5. O prestador fornece uma descrição junto de sua foto de perfil | 6. O sistema valida todas as informações e envia um código de confirmação no email do prestador |
+| 7. O prestador não recebe o código de verificação e solicita um reenvio | 8. O sistema recebe a solicitação e reenvia o código para o email
+| 9. O prestador digita o código recebido por email e envia ao sistema | 10. O sistema valida o código recebido e confirma o cadastro
