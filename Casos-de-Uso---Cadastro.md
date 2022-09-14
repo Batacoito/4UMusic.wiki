@@ -17,5 +17,5 @@
 | Cliente| Sistema |
 | --- | --- |
 | 1. O cliente solicita um cadastro ao sistema | 2. O sistema solicita um preenchimento de formulário para o cadastro do cliente |
-| 3. O cliente preenche o formulário de cadastro e envia as informações para o sistema | 4. O sistema valida as informações e envia um código de confirmação no email do cliente |
-| 5. O cliente digita o código recebido por email e envia ao sistema | 6. O sistema valida o código recebido e confirma o cadastro
+| 3. O cliente preenche o formulário de cadastro e envia as informações para o sistema | 4a. O sistema identifica que as informações de cadastro já foram utilizadas e informa o cliente |
+| 5a. O cliente recebe a informação e retoma o processo de cadastro 
