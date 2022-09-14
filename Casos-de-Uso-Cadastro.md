@@ -1,5 +1,4 @@
-<h1>Cliente<h1>
-<h2>Fluxo Principal<h2>
+<h1>Cliente<h1>\n<h2>Fluxo Principal<h2>
 
 
 | Cliente| Sistema |
