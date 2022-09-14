@@ -12,4 +12,4 @@ Ver [Resposta do Prestador](https://github.com/Batacoito/4UMusic/wiki/Casos-de-U
 
 <h2>Confirmar presença<h2>
 
-Ver [Comprovar Presença - Fluxo Principal](https://github.com/Batacoito/4UMusic/wiki/Casos-de-Uso-Confirmar-Presen%C3%A7a)
+Ver [Confirmar Presença - Fluxo Principal](https://github.com/Batacoito/4UMusic/wiki/Casos-de-Uso-Confirmar-Presen%C3%A7a)
