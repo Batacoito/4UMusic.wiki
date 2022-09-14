@@ -32,4 +32,4 @@
 | 9b. O cliente preenche o formulário e envia ao sistema | 10b. O sistema  não valida as informações e pede reeprenchimento do formulário
 | 11b. Ver Fluxo Principal
 
-Alterações - Ver [Alteração Recebimento Cliente- Fluxo Principal](https://github.com/Batacoito/4UMusic/wiki/Casos-de-Uso-Altera%C3%A7%C3%B5es-Pagamento-Recebimento)
+Alterações - Ver [Alteração Pagamento Cliente- Fluxo Principal](https://github.com/Batacoito/4UMusic/wiki/Casos-de-Uso-Altera%C3%A7%C3%B5es-Pagamento-Recebimento)
