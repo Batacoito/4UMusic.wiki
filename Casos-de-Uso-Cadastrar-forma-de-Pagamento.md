@@ -31,3 +31,5 @@
 | 7b. O cliente solicita adicionar uma nova forma de pagamento (cartão de crédito ou chave pix) | 8b. O sistema solicita um preenchimeto de formulário ao cliente 
 | 9b. O cliente preenche o formulário e envia ao sistema | 10b. O sistema  não valida as informações e pede reeprenchimento do formulário
 | 11b. Ver Fluxo Principal
+
+Alterações - Ver [Alteração Recebimento Cliente- Fluxo Principal](https://github.com/Batacoito/4UMusic/wiki/Casos-de-Uso-Altera%C3%A7%C3%B5es-Pagamento-Recebimento)
