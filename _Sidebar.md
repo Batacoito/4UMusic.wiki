@@ -43,6 +43,7 @@
 * [Classes](https://github.com/Batacoito/4UMusic/wiki/Diagrama-de-classes)
 
 **Casos de Uso**
+* [Casos de uso](https://github.com/Batacoito/4UMusic/wiki/Casos-de-uso-2.0)
 * [Cadastrar Conta](https://github.com/Batacoito/4UMusic/wiki/Casos-de-Uso-Cadastro)
 * [Solicitar Serviço](https://github.com/Batacoito/4UMusic/wiki/Casos-de-Uso---Solicitar-Servi%C3%A7o)
 * [Manter Perfil](https://github.com/Batacoito/4UMusic/wiki/Casos-de-Uso-Manter-Perfil)
