@@ -12,10 +12,16 @@
 
 | Cliente| Sistema |
 | --- | --- |
-| 1. O cliente solicita um cadastro ao sistema | 2. O sistema solicita um preenchimento de formulário para o cadastro do cliente |
-| 3. O cliente preenche o formulário de cadastro e envia as informações para o sistema | 4a. O sistema identifica que as informações de cadastro já foram utilizadas e informa o cliente |
+| 1a. O cliente solicita um cadastro ao sistema | 2a. O sistema solicita um preenchimento de formulário para o cadastro do cliente |
+| 3a. O cliente preenche o formulário de cadastro e envia as informações para o sistema | 4a. O sistema identifica que as informações de cadastro já foram utilizadas e informa o cliente |
 | 5a. O cliente recebe a informação e retoma o processo de cadastro 
 
 <h1>Fluxo Alternativo<h1>
 
+| Cliente| Sistema |
+| --- | --- |
+| 1b. O cliente solicita um cadastro ao sistema | 2b. O sistema solicita um preenchimento de formulário para o cadastro do cliente |
+| 3b. O cliente preenche o formulário de cadastro e envia as informações para o sistema | 4b. O sistema valida as informações e envia um código de confirmação no email do cliente |
+| 5b. O cliente não recebe o código de verificação e solicita um reenvio | 6b. O sistema recebe a solicitação e reenvia o código para o email
+| 7b. O cliente digita o código recebido por email e envia ao sistema | 8b. O sistema valida o código recebido e confirma o cadastro
 
