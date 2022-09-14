@@ -1,5 +1,5 @@
 <h1>Cliente<h1>
-<h2>Fluxo Principal<h2>
+<h2>Fluxo Principal - Alteração de Pagamento<h2>
 
 | Cliente | Sistema |
 | --- | --- |
@@ -20,7 +20,7 @@
 | 9a. O cliente não confirma as alterações e cancela a operação | 10a. O sistema recebe a mensagem e encerra o procedimento
 
 <h1>Prestador<h1>
-<h2>Fluxo Principal<h2>
+<h2>Fluxo Principal - Alteração de Recebimento<h2>
 
 | Prestador | Sistema |
 | --- | --- |
