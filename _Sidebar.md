@@ -40,19 +40,6 @@
 
 **Casos de uso 2.0 (Pedro Paizam, Enzo Pellegrini, Rafael Carraro e Kawê)**
 * [Casos de uso](https://github.com/Batacoito/4UMusic/wiki/Casos-de-uso-2.0)
-* [Casos de uso - Cadastrar Conta](https://github.com/Batacoito/4UMusic/wiki/Casos-de-Uso-Cadastro)
-* [Casos de uso - Solicitar Serviço](https://github.com/Batacoito/4UMusic/wiki/Casos-de-Uso---Solicitar-Servi%C3%A7o)
-* [Casos de uso - Manter Perfil](https://github.com/Batacoito/4UMusic/wiki/Casos-de-Uso-Manter-Perfil)
-* [Casos de uso - Manter Festas](https://github.com/Batacoito/4UMusic/wiki/Casos-de-Uso-Manter-Festas)
-* [Casos de uso - Cancelar Solicitações](https://github.com/Batacoito/4UMusic/wiki/Casos-de-Uso-Cancelamento-de-Festa)
-* [Casos de uso - Realizar Serviços](https://github.com/Batacoito/4UMusic/wiki/Casos-de-Uso-Realizar-Servi%C3%A7o)
-* [Casos de uso - Resposta do Prestador](https://github.com/Batacoito/4UMusic/wiki/Casos-de-Uso-Resposta-do-Prestador)
-* [Casos de uso - Confirmar Presença](https://github.com/Batacoito/4UMusic/wiki/Casos-de-Uso-Confirmar-Presen%C3%A7a)
-* [Casos de uso - Pagar Taxa](https://github.com/Batacoito/4UMusic/wiki/Casos-de-Uso-Pagar-Multa)
-* [Casos de uso - Cadastrar Forma de Recebimento](https://github.com/Batacoito/4UMusic/wiki/Casos-de-Uso-Cadastrar-forma-de-Recebimento)
-* [Casos de uso - Cadastrar Forma de Pagamento](https://github.com/Batacoito/4UMusic/wiki/Casos-de-Uso-Cadastrar-forma-de-Pagamento)
-* [Casos de uso - Alteração de Pagamento/Recebimento](https://github.com/Batacoito/4UMusic/wiki/Casos-de-Uso-Altera%C3%A7%C3%B5es-Pagamento-Recebimento)
-
 
 **Casos de uso 3.0 (Leonardo e Guilherme)**
 * [Casos de uso](https://github.com/Batacoito/4UMusic/wiki/Casos-de-Uso-3.0)
