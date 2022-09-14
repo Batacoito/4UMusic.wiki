@@ -1,8 +1,11 @@
 <h1>Cliente<h1>
 <h2>Fluxo Principal<h2>
 
-| Cliente| Sistema |
+| Cliente | Sistema |
 | --- | --- |
-| 1. O cliente solicita um cadastro ao sistema | 2. O sistema solicita um preenchimento de formulário para o cadastro do cliente |
-| 3. O cliente preenche o formulário de cadastro e envia as informações para o sistema | 4. O sistema valida as informações e envia um código de confirmação no email do cliente |
-| 5. O cliente digita o código recebido por email e envia ao sistema | 6. O sistema valida o código recebido e confirma o cadastro
+| 1. O cliente solicita uma busca por prestadores | 2. O sistema exibe a aba de busca ao cliente e pede para que preencha o campo de busca
+| 3. O cliente preenche o campo de busca com suas preferências | 4. O sistema filtra as informações e fornece os resultados obtidos pela busca
+| 5. O cliente seleciona o prestador desejado | 6. O sistema exibe o perfil do prestador selecionado
+| 7. O cliente avalia o perfil do prestador e solicita o serviço | 8. O sistema pede para que o cliente escolha em qual festa deseja reservar
+| 9. O cliente seleciona a festa desejada | 10. O sistema exibe uma tela para o cliente preencher um breve formulário
+| 11. O cliente preenche as informações e envia ao sistema | 12. O sistema confirma a solicitação e envia a proposta ao prestador escolhido 
