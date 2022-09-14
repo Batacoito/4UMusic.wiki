@@ -1,4 +1,5 @@
-<h1>Fluxo Principal<h1>
+<h1>Cliente<h1>
+<h2>Fluxo Principal<h2>
 
 
 | Cliente| Sistema |
@@ -7,7 +8,7 @@
 | 3. O cliente preenche o formulário de cadastro e envia as informações para o sistema | 4. O sistema valida as informações e envia um código de confirmação no email do cliente |
 | 5. O cliente digita o código recebido por email e envia ao sistema | 6. O sistema valida o código recebido e confirma o cadastro
 
-<h1>Fluxo Alternativo - Informações já utilizadas para cadastro<h1>
+<h2>Fluxo Alternativo - Informações já utilizadas para cadastro<h2>
 
 
 | Cliente| Sistema |
@@ -16,7 +17,7 @@
 | 3a. O cliente preenche o formulário de cadastro e envia as informações para o sistema | 4a. O sistema identifica que as informações de cadastro já foram utilizadas e informa o cliente |
 | 5a. O cliente recebe a informação e retoma o processo de cadastro 
 
-<h1>Fluxo Alternativo - Cliente não recebe o código de verificação<h1>
+<h2>Fluxo Alternativo - Cliente não recebe o código de verificação<h2>
 
 | Cliente| Sistema |
 | --- | --- |
