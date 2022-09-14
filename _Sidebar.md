@@ -28,8 +28,6 @@
 
 **Diagramas**
 * [Classes](https://github.com/Batacoito/4UMusic/wiki/Diagramas)
-* [Classes - Leo e Guilherme](https://github.com/Batacoito/4UMusic/wiki/Diagrama)
-* [Classes - Enzo, Kawe, Pedro e Rafael](https://github.com/Batacoito/4UMusic/wiki/Diagrama-de-classes)
 
 **Sequencia Casos de uso**
 * [Sequência de casos de uso Reservar Prestador](https://github.com/Batacoito/4UMusic/wiki/Sequ%C3%AAncia-de-Caso-de-Uso---Reservar-Prestador)
@@ -37,15 +35,6 @@
 * [Sequência de casos de uso Pedro Mercês](https://github.com/Batacoito/4UMusic/wiki/Sequência-de-casos-de-uso-Pedro-Mercês)
 * [Sequencia de casos de uso Rafael Martins](https://github.com/Batacoito/4UMusic/wiki/Sequencia-Casos-de-uso-Rafael-Martins)
 * [Sequência de casos de uso Cancelar Solicitações](https://github.com/Batacoito/4UMusic/wiki/Cancelar-solicita%C3%A7%C3%A3o)
-
-**Casos de uso 2.0 (Pedro Paizam, Enzo Pellegrini, Rafael Carraro e Kawê)**
-* [Casos de uso](https://github.com/Batacoito/4UMusic/wiki/Casos-de-uso-2.0)
-
-**Casos de uso 3.0 (Leonardo e Guilherme)**
-* [Casos de uso](https://github.com/Batacoito/4UMusic/wiki/Casos-de-Uso-3.0)
-* [Caso de uso - Comprovar Presença](https://github.com/Batacoito/4UMusic/wiki/Sequ%C3%AAncia-de-Caso-de-Uso---Comprovar-Presen%C3%A7a)
-* [Caso de uso - Avaliar Proposta](https://github.com/Batacoito/4UMusic/wiki/Avaliar-Propostas)
-* [Caso de uso - Manter Festa](https://github.com/Batacoito/4UMusic/wiki/Manter-Festa)
 
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
 ***NOVO***
