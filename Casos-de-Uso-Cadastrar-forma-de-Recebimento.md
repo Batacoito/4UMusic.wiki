@@ -31,3 +31,5 @@
 | 7b. O prestador solicita adicionar uma nova forma de pagamento (conta bancária ou chave pix) | 8b. O sistema solicita um preenchimeto de formulário ao prestador
 | 9b. O prestador preenche o formulário e envia ao sistema | 10b. O sistema  não valida as informações e pede reeprenchimento do formulário
 | 11b. Ver Fluxo Principal
+
+Alterações - Ver [Alteração Recebimento - Fluxo Principal](https://github.com/Batacoito/4UMusic/wiki/Casos-de-Uso-Altera%C3%A7%C3%B5es-Pagamento-Recebimento)
