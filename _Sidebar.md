@@ -49,6 +49,7 @@
 * [Casos de uso - Pagar Taxa](https://github.com/Batacoito/4UMusic/wiki/Casos-de-Uso-Pagar-Multa)
 * [Casos de uso - Cadastrar Forma de Recebimento](https://github.com/Batacoito/4UMusic/wiki/Casos-de-Uso-Cadastrar-forma-de-Recebimento)
 * [Casos de uso - Cadastrar Forma de Pagamento](https://github.com/Batacoito/4UMusic/wiki/Casos-de-Uso-Cadastrar-forma-de-Pagamento)
+* [Casos de uso - Alteração de Pagamento/Recebimento](https://github.com/Batacoito/4UMusic/wiki/Casos-de-Uso-Altera%C3%A7%C3%B5es-Pagamento-Recebimento)
 
 
 **Casos de uso 3.0 (Leonardo e Guilherme)**
