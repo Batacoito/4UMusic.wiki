@@ -47,6 +47,7 @@
 * [Casos de uso - Resposta do Prestador](https://github.com/Batacoito/4UMusic/wiki/Casos-de-Uso-Resposta-do-Prestador)
 * [Casos de uso - Confirmar Presença](https://github.com/Batacoito/4UMusic/wiki/Casos-de-Uso-Confirmar-Presen%C3%A7a)
 * [Casos de uso - Pagar Taxa](https://github.com/Batacoito/4UMusic/wiki/Casos-de-Uso-Pagar-Multa)
+* [Casos de uso - Cadastrar Forma de Recebimento](https://github.com/Batacoito/4UMusic/wiki/Casos-de-Uso-Cadastrar-forma-de-Recebimento)
 
 
 **Casos de uso 3.0 (Leonardo e Guilherme)**
