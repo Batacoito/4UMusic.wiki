@@ -63,7 +63,7 @@
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
 ***NOVO***
 
-**Diagrama de classes
+**Diagrama de classes**
 * [Classes](https://github.com/Batacoito/4UMusic/wiki/Diagrama-de-classes)
 
 **Casos de Uso**
