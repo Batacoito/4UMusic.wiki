@@ -8,6 +8,7 @@
 | 4. O prestador aguarda a avaliação | 5. O sistema valida o comprovante e notifica o cliente 
 
 <h2>Fluxo Alternativo - Prestador não consegue comprovar presença<h2>
+
 | Prestador | Sistema |
 | --- | --- |
 || 1a. O sistema informa que a festa foi finalizada e pede a comprovação de presença ao prestador
