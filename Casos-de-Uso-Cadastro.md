@@ -46,8 +46,8 @@
 
 | Prestador | Sistema |
 | --- | --- |
-| 1. O prestador solicita um cadastro ao sistema | 2. O sistema solicita um preenchimento de formulário para o cadastro do prestador como grupo ou sozinho
-| 3. O prestador preenche o formulário de cadastro correspondente  e envia as informações para o sistema | 4. O sistema disponibiliza a opção de acrescentar uma foto e uma descrição do prestador 
-| 5. O prestador fornece uma descrição junto de sua foto de perfil | 6. O sistema valida todas as informações e envia um código de confirmação no email do prestador |
-| 7. O prestador não recebe o código de verificação e solicita um reenvio | 8. O sistema recebe a solicitação e reenvia o código para o email
-| 9. O prestador digita o código recebido por email e envia ao sistema | 10. O sistema valida o código recebido e confirma o cadastro
+| 1b. O prestador solicita um cadastro ao sistema | 2b. O sistema solicita um preenchimento de formulário para o cadastro do prestador como grupo ou sozinho
+| 3b. O prestador preenche o formulário de cadastro correspondente  e envia as informações para o sistema | 4b. O sistema disponibiliza a opção de acrescentar uma foto e uma descrição do prestador 
+| 5b. O prestador fornece uma descrição junto de sua foto de perfil | 6b. O sistema valida todas as informações e envia um código de confirmação no email do prestador |
+| 7b. O prestador não recebe o código de verificação e solicita um reenvio | 8b. O sistema recebe a solicitação e reenvia o código para o email
+| 9b. O prestador digita o código recebido por email e envia ao sistema | 10b. O sistema valida o código recebido e confirma o cadastro
