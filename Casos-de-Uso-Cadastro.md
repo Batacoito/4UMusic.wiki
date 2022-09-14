@@ -25,3 +25,4 @@
 | 5b. O cliente não recebe o código de verificação e solicita um reenvio | 6b. O sistema recebe a solicitação e reenvia o código para o email
 | 7b. O cliente digita o código recebido por email e envia ao sistema | 8b. O sistema valida o código recebido e confirma o cadastro
 
+<h1>Prestador<h1><h2>Fluxo Principal<h2>
