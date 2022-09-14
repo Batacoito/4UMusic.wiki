@@ -10,6 +10,8 @@ Ver [Solicitar Serviço - Fluxo Principal](https://github.com/Batacoito/4UMusic/
 | 3. O prestador seleciona uma das propostas | 4. O sistema fornece as informações da proposta 
 
 <h2> Aceitar proposta <h2> 
+
+
 | Prestador | Sistema |
 | --- | --- |
 | 1. O prestador avalia as informações da proposta feita pelo cliente | 2. O sistema aguarda a resposta do prestador
