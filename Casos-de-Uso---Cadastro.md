@@ -1,8 +1,6 @@
 <h1>Fluxo Principal<h1>
 
 
-
-
 | Cliente| Sistema |
 | --- | --- |
 | 1. O cliente solicita um cadastro ao sistema | 2. O sistema solicita um preenchimento de formulário para o cadastro do cliente |
@@ -12,10 +10,12 @@
 <h1>Fluxo Alternativo<h1>
 
 
-
-
 | Cliente| Sistema |
 | --- | --- |
 | 1. O cliente solicita um cadastro ao sistema | 2. O sistema solicita um preenchimento de formulário para o cadastro do cliente |
 | 3. O cliente preenche o formulário de cadastro e envia as informações para o sistema | 4a. O sistema identifica que as informações de cadastro já foram utilizadas e informa o cliente |
 | 5a. O cliente recebe a informação e retoma o processo de cadastro 
+
+<h1>Fluxo Alternativo<h1>
+
+
