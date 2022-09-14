@@ -42,7 +42,7 @@
 * [Casos de uso - Solicitar Serviço](https://github.com/Batacoito/4UMusic/wiki/Casos-de-Uso---Solicitar-Servi%C3%A7o)
 * [Casos de uso - Manter Perfil](https://github.com/Batacoito/4UMusic/wiki/Casos-de-Uso-Manter-Perfil)
 * [Casos de uso - Manter Festas](https://github.com/Batacoito/4UMusic/wiki/Casos-de-Uso-Manter-Festas)
-* [Casos de uso - Cancelamento de festa](https://github.com/Batacoito/4UMusic/wiki/Casos-de-Uso-Cancelamento-de-Festa)
+* [Casos de uso - Cancelar Solicitações](https://github.com/Batacoito/4UMusic/wiki/Casos-de-Uso-Cancelamento-de-Festa)
 
 
 **Casos de uso 3.0 (Leonardo e Guilherme)**
