@@ -26,3 +26,18 @@
 | 7b. O cliente digita o código recebido por email e envia ao sistema | 8b. O sistema valida o código recebido e confirma o cadastro
 
 <h1>Prestador<h1><h2>Fluxo Principal<h2>
+
+| Prestador | Sistema |
+| --- | --- |
+| 1. O prestador solicita um cadastro ao sistema | 2. O sistema solicita um preenchimento de formulário para o cadastro do prestador |
+| 3. O prestador preenche o formulário de cadastro e envia as informações para o sistema | 4. O sistema disponibiliza a opção de acrescentar uma foto e uma descrição do prestador |
+| 5. O prestador fornece uma descrição junto de sua foto de perfil | 6. O sistema valida todas as informações e envia um código de confirmação no email do prestador |
+| 7. O prestador digita o código recebido por email e envia ao sistema | 8. O sistema valida o código recebido e confirma o cadastro
+
+<h2>Fluxo Alternativo - Informações já utilizadas para cadastro<h2>
+
+| Prestador | Sistema |
+| --- | --- |
+| 1. O prestador solicita um cadastro ao sistema | 2. O sistema solicita um preenchimento de formulário para o cadastro do prestador |
+| 3. O prestador preenche o formulário de cadastro e envia as informações para o sistema | 4. O sistema verifica que já existe o cadastro solicitado e informa o prestador |
+| 5. O prestador é informado e altera as informações para continuar o cadastro  | 
