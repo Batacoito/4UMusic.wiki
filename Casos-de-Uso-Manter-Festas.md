@@ -36,4 +36,6 @@
 | 9.1b. O cliente não confirma as alterações e cancela | 10.1b. O sistema finaliza o processo e retorna para a tela de vizualização da festa
 
 <h2>Fluxo Alternativo - O Cliente deseja cancelar a festa<h2>
+
+
 Ver [Cancelamento de festa](https://github.com/Batacoito/4UMusic/wiki/Casos-de-Uso-Cancelamento-de-Festa)
