@@ -8,4 +8,5 @@ Ver [Solicitar Serviço - Fluxo Principal](https://github.com/Batacoito/4UMusic/
 | --- | --- |
 | 1. O prestador solicita uma exibição de propostas | 2. O sistema exibe as proposta de serviço
 | 3. O prestador seleciona uma das propostas | 4. O sistema fornece as informações da proposta 
-| 5. O prestador aceita a proposta
+
+<h2> Aceitar proposta <h2> 
