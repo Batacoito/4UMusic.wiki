@@ -8,6 +8,7 @@
 * [Consultar Propostas](https://media.discordapp.net/attachments/880598382517825556/1021177805586837555/Consultar_Propostas.png)
 * [Pagar Multa](https://media.discordapp.net/attachments/880598382517825556/1021177805880426677/Pagar_Multa.png?width=1000&height=1378)
 * [Manter Festa](https://media.discordapp.net/attachments/689597124874469377/1021177025207214180/Manter_Festa.jpg?width=674&height=1379)
-
+* [Cadastrar Cliente]()
+* [Cadastrar Prestador]()
 
  
