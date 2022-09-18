@@ -3,7 +3,7 @@
 
 | Cliente | Sistema |
 | --- | --- |
-| 1. O cliente solicita vizualizar suas festas | 2. O sistema exibe as festas do cliente
+| 1. O cliente solicita visualizar suas festas | 2. O sistema exibe as festas do cliente
 | 3. O cliente seleciona uma de suas festas | 4. O sistema exibe as informações da festa selecionada
 | 5. O cliente escolhe cancelar a festa | 6. O sistema pede confirmação do cancelamento da festa
 | 7. O cliente confirma o cancelamento | 8. O sistema cancela a festa e notifica o prestador
