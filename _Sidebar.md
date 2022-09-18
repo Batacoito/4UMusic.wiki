@@ -56,3 +56,6 @@
 * [Cadastrar Forma de Recebimento](https://github.com/Batacoito/4UMusic/wiki/Casos-de-Uso-Cadastrar-forma-de-Recebimento)
 * [Cadastrar Forma de Pagamento](https://github.com/Batacoito/4UMusic/wiki/Casos-de-Uso-Cadastrar-forma-de-Pagamento)
 * [Alteração de Pagamento/Recebimento](https://github.com/Batacoito/4UMusic/wiki/Casos-de-Uso-Altera%C3%A7%C3%B5es-Pagamento-Recebimento)
+
+**Diagrama de sequência**
+* [Menu - Diagrama de Sequência](https://github.com/Batacoito/4UMusic/wiki/Menu---Diagrama-de-Sequ%C3%AAncia)
