@@ -1,4 +1,4 @@
-![](https://imgur.com/buKE98M.png)
+![](https://media.discordapp.net/attachments/689595933595402373/1021191043137404978/diagrama_de_classes.drawio_2.png)
 
 
 
