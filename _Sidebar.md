@@ -48,7 +48,7 @@
 * [Solicitar Serviço](https://github.com/Batacoito/4UMusic/wiki/Casos-de-Uso---Solicitar-Servi%C3%A7o)
 * [Manter Perfil](https://github.com/Batacoito/4UMusic/wiki/Casos-de-Uso-Manter-Perfil)
 * [Manter Festas](https://github.com/Batacoito/4UMusic/wiki/Casos-de-Uso-Manter-Festas)
-* [Cancelar Solicitações](https://github.com/Batacoito/4UMusic/wiki/Casos-de-Uso-Cancelamento-de-Festa)
+* [Cancelar Festa](https://github.com/Batacoito/4UMusic/wiki/Casos-de-Uso-Cancelamento-de-Festa)
 * [Consultar Propostas](https://github.com/Batacoito/4UMusic/wiki/Casos-de-Uso-Consultar-Propostas)
 * [Resposta do Prestador](https://github.com/Batacoito/4UMusic/wiki/Casos-de-Uso-Resposta-do-Prestador)
 * [Confirmar Presença](https://github.com/Batacoito/4UMusic/wiki/Casos-de-Uso-Confirmar-Presen%C3%A7a)
