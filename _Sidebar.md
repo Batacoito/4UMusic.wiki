@@ -65,7 +65,7 @@
 * [Cancelamento Festa](https://github.com/Batacoito/4UMusic/wiki/Cancelamento-Festa)
 * [Cadastra/Altera Recebimento](https://github.com/Batacoito/4UMusic/wiki/Cadastra-Altera-Recebimento)
 * [Cadastra/Altera Pagamento](https://media.discordapp.net/attachments/689595933595402373/1021177427004772442/Cadastra_Pagamento.png)
-* [Valida Presença](https://media.discordapp.net/attachments/689595933595402373/1021177526950822028/Presenca.png?width=1159&height=1378)
+* [Valida Presença](https://github.com/Batacoito/4UMusic/wiki/Valida-Presen%C3%A7a)
 * [Consultar Propostas](https://media.discordapp.net/attachments/880598382517825556/1021177805586837555/Consultar_Propostas.png)
 * [Pagar Multa](https://media.discordapp.net/attachments/880598382517825556/1021177805880426677/Pagar_Multa.png?width=1000&height=1378)
 * [Manter Festa](https://media.discordapp.net/attachments/689597124874469377/1021177025207214180/Manter_Festa.jpg?width=674&height=1379)
