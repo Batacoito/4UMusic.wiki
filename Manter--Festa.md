@@ -1,1 +1,1 @@
-![](https://media.discordapp.net/attachments/689597124874469377/1021177025207214180/Manter_Festa.jpg?width=674&height=1379)
+![](https://media.discordapp.net/attachments/957808021650673684/1022283874790817902/Manter_Festa.drawio.png?width=330&height=676)
