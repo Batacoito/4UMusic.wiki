@@ -69,5 +69,5 @@
 * [Consultar Propostas](https://cdn.discordapp.com/attachments/517435113261498406/1023773591818489860/Consultar_propostas.png)
 * [Pagar Multa](https://github.com/Batacoito/4UMusic/wiki/Pagar-Multa)
 * [Manter Festa](https://github.com/Batacoito/4UMusic/wiki/Manter--Festa)
-* [Cadastrar Cliente](https://media.discordapp.net/attachments/689595933595402373/1021188794843676672/diagrama_de_classes.drawio_1.png)
+* [Cadastrar Cliente](https://github.com/Batacoito/4UMusic/wiki/Cadastrar-Cliente)
 * [Cadastrar Prestador](https://github.com/Batacoito/4UMusic/wiki/Cadastrar-Prestador)
