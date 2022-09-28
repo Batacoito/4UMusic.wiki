@@ -66,7 +66,7 @@
 * [Cadastra/Altera Recebimento](https://github.com/Batacoito/4UMusic/wiki/Cadastra-Altera-Recebimento)
 * [Cadastra/Altera Pagamento](https://github.com/Batacoito/4UMusic/wiki/Cadastra-Altera-Pagamento)
 * [Valida Presença](https://github.com/Batacoito/4UMusic/wiki/Valida-Presen%C3%A7a)
-* [Consultar Propostas](https://cdn.discordapp.com/attachments/517435113261498406/1023773591818489860/Consultar_propostas.png)
+* [Consultar Propostas](https://github.com/Batacoito/4UMusic/wiki/Consultar--Propostas)
 * [Pagar Multa](https://github.com/Batacoito/4UMusic/wiki/Pagar-Multa)
 * [Manter Festa](https://github.com/Batacoito/4UMusic/wiki/Manter--Festa)
 * [Cadastrar Cliente](https://github.com/Batacoito/4UMusic/wiki/Cadastrar-Cliente)
