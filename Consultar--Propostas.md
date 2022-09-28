@@ -1,0 +1,1 @@
+![](https://cdn.discordapp.com/attachments/517435113261498406/1023773591818489860/Consultar_propostas.png)
