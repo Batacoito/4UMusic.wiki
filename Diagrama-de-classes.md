@@ -1,1 +1,1 @@
-![](https://imgur.com/TVgagM4.png)
+![](https://media.discordapp.net/attachments/689597124874469377/1026196582212849705/diagrama_de_classes-2-10.drawio.png)
