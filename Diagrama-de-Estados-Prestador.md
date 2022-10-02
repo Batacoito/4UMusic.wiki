@@ -1,0 +1,1 @@
+![](https://media.discordapp.net/attachments/689597124874469377/1026224000260649071/Diagrama_de_estado_-_Prestador-Pagina-2.drawio.png)
