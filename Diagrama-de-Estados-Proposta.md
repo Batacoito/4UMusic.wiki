@@ -1,1 +1,1 @@
-asd
+![](https://cdn.discordapp.com/attachments/970104078241775657/1026999813650260119/Diagrama_sem_nome.jpg)
