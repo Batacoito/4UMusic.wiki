@@ -1,1 +1,1 @@
-![](https://media.discordapp.net/attachments/689595933595402373/1026215659987804342/diagrama_de_classes-2-10-2.drawio_3.png)
+![](https://media.discordapp.net/attachments/689597124874469377/1027343972101783552/diagrama_de_classes-2-10-2.drawio_4.png?width=936&height=676)
