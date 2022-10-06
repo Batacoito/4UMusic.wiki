@@ -1,10 +1,10 @@
 Perfil do prestador (feito por [Rafael Carraro](https://github.com/rcarraro)):
 
-![](https://imgur.com/XzFXtFn.png)]
+![](https://imgur.com/XzFXtFn.png)
 
 Página de edição do perfil do prestador (feito por [Rafael Carraro](https://github.com/rcarraro)):
 
-![](https://imgur.com/feS7RcH.png)]
+![](https://imgur.com/feS7RcH.png)
 
 Lista de cartões (feito por [Rafael Carraro](https://github.com/rcarraro)): 
 
