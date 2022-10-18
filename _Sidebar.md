@@ -82,8 +82,9 @@
 * [Pagamento](https://github.com/Batacoito/4UMusic/wiki/Diagrama-de-Estados-Pagamento)
 
 **Diagrama de atividades**
-* [Diagrama Geral de Atividades](https://github.com/Batacoito/4UMusic/wiki/Diagrama-de-Atividades-Geral)
-* [Diagrama Geral de Atividades - Pagamento](https://github.com/Batacoito/4UMusic/wiki/Diagrama-de-atividades(pagamento))
+* [Diagrama de Atividades - Geral](https://github.com/Batacoito/4UMusic/wiki/Diagrama-de-Atividades-Geral)
+* [Diagrama de Atividades - Pagamento](https://github.com/Batacoito/4UMusic/wiki/Diagrama-de-atividades(pagamento))
+* [Diagrama de Atividades - Busca](https://github.com/Batacoito/4UMusic/wiki/Diagrama-de-atividades(pagamento))
 * [Diagrama de Componentes](https://github.com/Batacoito/4UMusic/wiki/Diagrama-de-Componentes)
 * [Diagrama de implantação](https://github.com/Batacoito/4UMusic/wiki/Diagrama-de-implanta%C3%A7%C3%A3o)
 
