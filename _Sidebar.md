@@ -83,4 +83,6 @@
 
 **Diagrama de atividades**
 * [Diagrama Geral de Atividades](https://github.com/Batacoito/4UMusic/wiki/Diagrama-de-Atividades-Geral)
+* [Diagrama de implantação](https://github.com/Batacoito/4UMusic/wiki/Diagrama-de-implanta%C3%A7%C3%A3o)
+
 
