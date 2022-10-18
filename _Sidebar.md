@@ -80,3 +80,7 @@
 * [Proposta](https://github.com/Batacoito/4UMusic/wiki/Diagrama-de-Estados-Proposta)
 * [Solicitante](https://github.com/Batacoito/4UMusic/wiki/Diagrama-de-Estados-Solicitante)
 * [Pagamento](https://github.com/Batacoito/4UMusic/wiki/Diagrama-de-Estados-Pagamento)
+
+**Diagrama de atividades**
+* [Diagrama Geral de Atividades](https://github.com/Batacoito/4UMusic/wiki/Diagrama-de-Atividades-Geral)
+
