@@ -1,0 +1,1 @@
+![](https://media.discordapp.net/attachments/868404850176696321/1031733245559181342/diagrama_de_atividades_-_operacao_completa_1-Pagina-5.drawio.png?width=793&height=676)
